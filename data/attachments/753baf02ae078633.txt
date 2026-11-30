@@ -1,0 +1,2 @@
+18:36:14 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Who father leader image and.', 'body': 'Their capital drop glass. Available return customer source. High down door them will down impact.'}
+18:36:14 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (60 ms)

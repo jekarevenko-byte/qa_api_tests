@@ -1,0 +1,2 @@
+18:36:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Garrett Flores', 'username': 'jesse77', 'email': 'hermangavin@example.net', 'phone': '(980)826-6744x00254', 'website': 'white-webster.com', 'address': {'street': 'Jones Ferry', 'suite': 'Apt. 334', 'city': 'South Robert', 'zipcode': '01607'}, 'company': {'name': 'Brown, Jones and Lopez', 'catchPhrase': 'Public-key secondary strategy', 'bs': 'enhance real-time e-business'}}
+18:36:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (66 ms)

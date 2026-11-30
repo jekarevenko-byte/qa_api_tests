@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 95,
+  "headers": {
+    "Date": "Mon, 30 Nov 2026 18:36:15 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c1-h7BXZkvOqZ26I7agSxMKc2DYOHE\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599985",
+    "x-ratelimit-reset": "1796065528",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZyjCEuyARx8kP1%2B%2BnD7u3MdVjMzgNxdbMWud12lAMVK%2FDQAvWh%2B33KAG9sq6hbiHWzmaqdaIRUNuL6Qb8CSDJsW%2Bzly1wjax0FS6i9OdfYX2aRSkBn%2BzfWsUgcMK8u9onibLbH2E9PZCJMjlwaQj\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a62bf4e4790724c6-CLT",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "jonestracy",
+    "email": "daltonphilip@example.com",
+    "phone": "596.432.2657x236",
+    "website": "robinson-roberts.com",
+    "address": {
+      "street": "James Fields",
+      "suite": "Suite 522",
+      "city": "Martinezburgh",
+      "zipcode": "68494"
+    },
+    "company": {
+      "name": "Hunter-Harper",
+      "catchPhrase": "User-friendly coherent policy",
+      "bs": "facilitate ubiquitous communities"
+    },
+    "id": 1
+  }
+}

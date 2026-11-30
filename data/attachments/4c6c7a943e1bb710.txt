@@ -1,0 +1,2 @@
+18:36:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Lori Ortiz', 'username': 'smithtina', 'email': 'jwoods@example.org', 'phone': '4233213423', 'website': 'meza.com', 'address': {'street': 'Bruce Lock', 'suite': 'Suite 095', 'city': 'Davidberg', 'zipcode': '63239'}, 'company': {'name': 'Owens-Brown', 'catchPhrase': 'Ergonomic static collaboration', 'bs': 'empower 24/365 models'}}
+18:36:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (68 ms)

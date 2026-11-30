@@ -1,0 +1,2 @@
+18:36:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Elizabeth Moore', 'username': 'diane05', 'email': 'qa@example.com', 'phone': '(320)949-2832', 'website': 'cole.com', 'address': {'street': 'Yoder Highway', 'suite': 'Apt. 948', 'city': 'Cynthiafort', 'zipcode': '23937'}, 'company': {'name': 'Brown-Hall', 'catchPhrase': 'Configurable demand-driven Local Area Network', 'bs': 'engineer wireless schemas'}}
+18:36:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (68 ms)

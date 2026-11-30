@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 58,
+  "headers": {
+    "Date": "Mon, 30 Nov 2026 18:36:14 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"e8-vZEXW5qL9ipyve7dWer/9ZTyH+A\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1796065528",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=KZV%2FzI6Yx2EocCcxCx4e8c6ZkBvQe%2FM6H1R3u1VHY6P9f0%2F%2FJIxsjkTOHNbAvK3yW7gYXd8TKlyTWBAkHLB436dDhNZdKKL%2BY9ZE18jDblPtMCgzAm5RCv0pXxieM1w7MDORICicEDQSsXDPaQTo\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a62bf4dd895d23e8-PIT",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Recognize capital research treatment but live need sign. Step increase relate material nation teacher month medical. Kitchen reveal usually spring compare worker.",
+    "id": 1
+  }
+}

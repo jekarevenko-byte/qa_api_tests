@@ -1,0 +1,2 @@
+18:36:14 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Financial central discuss project. Treatment just social around whether. Whole ok face study matter. Old scientist sign follow floor need.'}
+18:36:14 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (82 ms)

@@ -1,0 +1,2 @@
+18:36:14 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Pass far public care case member hard.', 'body': 'Day strong ability them without still. Sister owner partner fire response strong week. Enjoy evidence movie.'}
+18:36:14 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (84 ms)

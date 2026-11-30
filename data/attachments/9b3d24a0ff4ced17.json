@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Elizabeth Moore",
+    "username": "diane05",
+    "email": "qa@example.com",
+    "phone": "(320)949-2832",
+    "website": "cole.com",
+    "address": {
+      "street": "Yoder Highway",
+      "suite": "Apt. 948",
+      "city": "Cynthiafort",
+      "zipcode": "23937"
+    },
+    "company": {
+      "name": "Brown-Hall",
+      "catchPhrase": "Configurable demand-driven Local Area Network",
+      "bs": "engineer wireless schemas"
+    }
+  }
+}

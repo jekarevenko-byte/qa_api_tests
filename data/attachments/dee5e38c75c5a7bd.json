@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 68,
+  "headers": {
+    "Date": "Mon, 30 Nov 2026 18:36:15 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "428",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ac-CbJqTmH34P2N00hNOIS7qJLqrMI\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1796065528",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Igi6efiWd7s%2FYjTDJtlIiv38DQFBxoTItmfEPaVEy3yEeh2%2FKEky8t4bIVts%2B8m8XMAeZwiLjYm%2BZ2W%2BguByN67QmJaYPOGTu21pJHiBV%2BoyHbaCnQGSDSC%2B6xHcaFAXNafXIltaMqPaiGTabEek\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a62bf4e4085824c6-CLT",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Elizabeth Moore",
+    "username": "diane05",
+    "email": "qa@example.com",
+    "phone": "(320)949-2832",
+    "website": "cole.com",
+    "address": {
+      "street": "Yoder Highway",
+      "suite": "Apt. 948",
+      "city": "Cynthiafort",
+      "zipcode": "23937"
+    },
+    "company": {
+      "name": "Brown-Hall",
+      "catchPhrase": "Configurable demand-driven Local Area Network",
+      "bs": "engineer wireless schemas"
+    },
+    "id": 11
+  }
+}

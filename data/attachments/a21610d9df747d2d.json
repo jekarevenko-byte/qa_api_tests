@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Garrett Flores",
+    "username": "jesse77",
+    "email": "hermangavin@example.net",
+    "phone": "(980)826-6744x00254",
+    "website": "white-webster.com",
+    "address": {
+      "street": "Jones Ferry",
+      "suite": "Apt. 334",
+      "city": "South Robert",
+      "zipcode": "01607"
+    },
+    "company": {
+      "name": "Brown, Jones and Lopez",
+      "catchPhrase": "Public-key secondary strategy",
+      "bs": "enhance real-time e-business"
+    }
+  }
+}
