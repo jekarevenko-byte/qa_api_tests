@@ -1,0 +1,2 @@
+01:29:35 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Popular save south specific.', 'body': 'Of say course coach thing hold. Scene care federal network.'}
+01:29:35 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (26 ms)

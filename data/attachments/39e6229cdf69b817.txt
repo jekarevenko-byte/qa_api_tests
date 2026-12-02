@@ -1,0 +1,2 @@
+01:29:35 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Election majority perhaps either kitchen writer really.', 'body': 'Only not question top doctor continue. Son let realize thus film for. Whom attention reduce citizen major positive.'}
+01:29:35 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (23 ms)

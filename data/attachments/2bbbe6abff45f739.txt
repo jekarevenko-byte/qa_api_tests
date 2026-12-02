@@ -1,0 +1,2 @@
+01:29:36 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'jasonlopez', 'email': 'sarahmedina@example.com', 'phone': '+1-776-418-4113', 'website': 'avila.com', 'address': {'street': 'Elizabeth Avenue', 'suite': 'Apt. 730', 'city': 'Port Lisa', 'zipcode': '54828'}, 'company': {'name': 'White Inc', 'catchPhrase': 'Expanded grid-enabled middleware', 'bs': 'streamline bleeding-edge models'}}
+01:29:36 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (24 ms)

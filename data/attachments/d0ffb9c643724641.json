@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 29,
+  "headers": {
+    "Date": "Wed, 02 Dec 2026 01:29:35 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"bc-2AXKABXvZcw8gQ2JvQKQgl8Ogl0\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599994",
+    "x-ratelimit-reset": "1796177428",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=vvfT8hG3I1tJIDMiNr3FNuVvAlhBISHJJZYaDQZfFtRT5tUMNNW9CbXatb0gGhmPa2%2FrzPZH8XgIHRyuY5IucnVYpSvj0RVnlznU84yNKsIGi1s3QE17hspGDVpv5nXpsZrhfVP7yYUwHvV52A8G\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6368fbd8b695806-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated",
+    "body": "Life pressure hospital mission clearly should. Out with report why guess. Evidence federal response along better smile time.",
+    "id": 1
+  }
+}

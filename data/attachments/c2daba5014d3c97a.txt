@@ -1,2 +1,0 @@
-18:36:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'taylorclaire', 'email': 'igross@example.org', 'phone': '469-576-5071x85078', 'website': 'carroll-brooks.com', 'address': {'street': 'Natalie Dam', 'suite': 'Apt. 553', 'city': 'Lake Amandaside', 'zipcode': '21630'}, 'company': {'name': 'Sanchez Ltd', 'catchPhrase': 'Cross-platform 6thgeneration process improvement', 'bs': 'reinvent interactive web-readiness'}}
-18:36:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (68 ms)

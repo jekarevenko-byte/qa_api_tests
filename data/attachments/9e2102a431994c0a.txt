@@ -1,2 +1,0 @@
-18:36:14 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Recognize capital research treatment but live need sign. Step increase relate material nation teacher month medical. Kitchen reveal usually spring compare worker.'}
-18:36:14 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (58 ms)

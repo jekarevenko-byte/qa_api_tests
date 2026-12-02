@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Sabrina Guerra PhD",
+    "username": "sandra38",
+    "email": "jerrysmall@example.net",
+    "phone": "808-488-1795",
+    "website": "miller-irwin.com",
+    "address": {
+      "street": "Stephanie Key",
+      "suite": "Suite 814",
+      "city": "Edwardhaven",
+      "zipcode": "15626"
+    },
+    "company": {
+      "name": "Young, Joseph and Davidson",
+      "catchPhrase": "Versatile local projection",
+      "bs": "optimize proactive applications"
+    }
+  }
+}

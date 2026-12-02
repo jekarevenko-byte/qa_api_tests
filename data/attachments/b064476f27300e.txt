@@ -1,0 +1,2 @@
+01:29:36 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Sabrina Guerra PhD', 'username': 'sandra38', 'email': 'jerrysmall@example.net', 'phone': '808-488-1795', 'website': 'miller-irwin.com', 'address': {'street': 'Stephanie Key', 'suite': 'Suite 814', 'city': 'Edwardhaven', 'zipcode': '15626'}, 'company': {'name': 'Young, Joseph and Davidson', 'catchPhrase': 'Versatile local projection', 'bs': 'optimize proactive applications'}}
+01:29:36 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (22 ms)

@@ -1,0 +1,2 @@
+01:29:36 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'mariacardenas', 'email': 'jasmine73@example.org', 'phone': '738-202-7405x8714', 'website': 'williamson.com', 'address': {'street': 'Perry Centers', 'suite': 'Suite 022', 'city': 'Danielview', 'zipcode': '07989'}, 'company': {'name': 'Weiss Ltd', 'catchPhrase': 'Multi-lateral dedicated architecture', 'bs': 'matrix revolutionary e-services'}}
+01:29:36 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (25 ms)

@@ -1,0 +1,2 @@
+01:29:36 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Sarah Chan', 'username': 'leedan', 'email': 'zmoss@example.org', 'phone': '(811)504-0578x91505', 'website': 'wilson-nelson.com', 'address': {'street': 'Watson Locks', 'suite': 'Suite 066', 'city': 'Taylorport', 'zipcode': '38684'}, 'company': {'name': 'Benson-Conley', 'catchPhrase': 'Progressive multimedia benchmark', 'bs': 'engage revolutionary deliverables'}}
+01:29:36 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (23 ms)
