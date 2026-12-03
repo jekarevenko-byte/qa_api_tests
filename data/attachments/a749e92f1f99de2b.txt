@@ -1,0 +1,2 @@
+06:29:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'randolphmartin', 'email': 'pbrooks@example.org', 'phone': '(842)308-5918', 'website': 'may.com', 'address': {'street': 'Timothy Port', 'suite': 'Suite 621', 'city': 'Jeffreyburgh', 'zipcode': '37591'}, 'company': {'name': 'Roman Group', 'catchPhrase': 'Public-key exuding approach', 'bs': 'incentivize customized paradigms'}}
+06:29:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (16 ms)

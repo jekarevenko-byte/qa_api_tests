@@ -1,0 +1,2 @@
+06:29:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Marco Lara', 'username': 'aschultz', 'email': 'harrismichael@example.org', 'phone': '761.449.7382x1639', 'website': 'castro-jones.com', 'address': {'street': 'Charles Shore', 'suite': 'Suite 067', 'city': 'East Joseph', 'zipcode': '37241'}, 'company': {'name': 'Steele, Macdonald and Chambers', 'catchPhrase': 'Visionary holistic paradigm', 'bs': 'transform cross-platform interfaces'}}
+06:29:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (20 ms)

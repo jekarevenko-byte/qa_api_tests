@@ -1,2 +1,0 @@
-01:29:36 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Mr. James Cook Jr.', 'username': 'timothymitchell', 'email': 'qa@example.com', 'phone': '553-241-8015', 'website': 'guerrero.com', 'address': {'street': 'Thompson Bridge', 'suite': 'Suite 205', 'city': 'East Cassie', 'zipcode': '15613'}, 'company': {'name': 'Smith-Atkins', 'catchPhrase': 'Upgradable demand-driven orchestration', 'bs': 'matrix cross-media methodologies'}}
-01:29:36 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (26 ms)

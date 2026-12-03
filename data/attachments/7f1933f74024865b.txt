@@ -1,2 +1,0 @@
-01:29:36 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'wcarter', 'email': 'mbrown@example.com', 'phone': '445-425-4483', 'website': 'pennington-smith.net', 'address': {'street': 'Blair Curve', 'suite': 'Suite 661', 'city': 'Port Brianna', 'zipcode': '83051'}, 'company': {'name': 'Williams and Sons', 'catchPhrase': 'Advanced homogeneous interface', 'bs': 'syndicate interactive action-items'}}
-01:29:36 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (25 ms)

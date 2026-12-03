@@ -1,0 +1,2 @@
+06:29:12 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Attention two yourself. Player work nice week. Cup letter tell above team.'}
+06:29:12 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (21 ms)
