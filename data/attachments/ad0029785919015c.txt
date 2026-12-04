@@ -1,2 +1,0 @@
-06:29:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jorge Ramsey', 'username': 'hardykatie', 'email': 'jacksonkaitlyn@example.org', 'phone': '720-325-4744', 'website': 'hawkins.info', 'address': {'street': 'Tracy Greens', 'suite': 'Apt. 965', 'city': 'South Erinbury', 'zipcode': '80951'}, 'company': {'name': 'Mueller-Santos', 'catchPhrase': 'Ameliorated impactful infrastructure', 'bs': 'aggregate customized bandwidth'}}
-06:29:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (15 ms)

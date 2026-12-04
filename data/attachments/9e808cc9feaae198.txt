@@ -1,2 +1,0 @@
-06:29:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Bruce Cross', 'username': 'pdavis', 'email': 'qa@example.com', 'phone': '+1-233-217-4310x04300', 'website': 'hess.org', 'address': {'street': 'Bautista Row', 'suite': 'Apt. 864', 'city': 'Port Elizabethton', 'zipcode': '21597'}, 'company': {'name': 'Warren-Williams', 'catchPhrase': 'Switchable leadingedge open system', 'bs': 'whiteboard frictionless metrics'}}
-06:29:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (14 ms)

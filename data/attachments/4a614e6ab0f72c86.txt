@@ -1,0 +1,2 @@
+14:27:58 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Sarah Mckee', 'username': 'johnscott', 'email': 'qa@example.com', 'phone': '4882412924', 'website': 'whitaker.com', 'address': {'street': 'Jones Keys', 'suite': 'Apt. 252', 'city': 'New Arielfurt', 'zipcode': '36538'}, 'company': {'name': 'Thompson LLC', 'catchPhrase': 'Operative intangible instruction set', 'bs': 'integrate robust deliverables'}}
+14:27:58 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (93 ms)

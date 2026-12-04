@@ -1,0 +1,2 @@
+14:27:58 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'fbrown', 'email': 'scott00@example.com', 'phone': '+1-999-599-4656x57031', 'website': 'powers-smith.com', 'address': {'street': 'Kevin Forks', 'suite': 'Suite 248', 'city': 'Terrytown', 'zipcode': '06303'}, 'company': {'name': 'Davis and Sons', 'catchPhrase': 'Networked logistical solution', 'bs': 'deliver innovative users'}}
+14:27:58 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (99 ms)

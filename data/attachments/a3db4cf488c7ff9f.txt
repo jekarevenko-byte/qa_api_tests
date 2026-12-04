@@ -1,0 +1,2 @@
+14:27:59 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'kday', 'email': 'eric59@example.org', 'phone': '988-371-5243x72071', 'website': 'thomas-burke.info', 'address': {'street': 'Gonzales Court', 'suite': 'Apt. 847', 'city': 'New Barbarashire', 'zipcode': '32419'}, 'company': {'name': 'Watts, Ingram and Taylor', 'catchPhrase': 'Expanded clear-thinking adapter', 'bs': 'synergize seamless methodologies'}}
+14:27:59 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (100 ms)

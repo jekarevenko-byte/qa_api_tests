@@ -1,0 +1,2 @@
+14:27:57 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Author anyone finish paper war chair.', 'body': 'Possible over join may game account.'}
+14:27:57 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (118 ms)

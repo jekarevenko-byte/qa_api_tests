@@ -1,0 +1,2 @@
+14:27:58 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Michael Gonzalez', 'username': 'kaitlyn36', 'email': 'bakerjustin@example.com', 'phone': '982-756-3057x0606', 'website': 'williams-carroll.net', 'address': {'street': 'Kristin Vista', 'suite': 'Apt. 678', 'city': 'Paulberg', 'zipcode': '36921'}, 'company': {'name': 'Flynn-Myers', 'catchPhrase': 'Quality-focused system-worthy challenge', 'bs': 'leverage 24/7 e-markets'}}
+14:27:58 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (95 ms)

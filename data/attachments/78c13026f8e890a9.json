@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 97,
+  "headers": {
+    "Date": "Fri, 04 Dec 2026 14:27:57 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"93-2+70oUfc947sHZ3IcGdNQ7UqYV0\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1796397028",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Q7omdNmVUHoIjRBSzcSTgoxykYCCE%2BCgzHhVVn4nhDhHVWhFVR8RLV1kefgqUjNuHzfZniA%2BDc2c4erH2xnsQYRcn4mIkgWEyMxTasVHxB4SUvEq%2BdNbkIdoNCGiFvnkiJnj1vzn46ppMV0Fw0IJ\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a64b7eadca9158c2-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Represent main concern investment. Smile last lay pass. Paper as check about.",
+    "id": 1
+  }
+}

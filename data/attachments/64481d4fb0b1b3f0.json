@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 100,
+  "headers": {
+    "Date": "Fri, 04 Dec 2026 14:27:59 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c4-k4vucoRG9+lBqM6jFdh6yJ43FCo\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1796397028",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=cyyjRdLCXFBBW1QMNorpwwnme%2FSeNBbAVdyaB8fqXc1WJmQvxBhezA0lRanAQhVicpdmp%2B%2BFEazNELV75Q0Og0zxjgn8FhhnPnRw9eDxBF07g%2BXfe7EHxjfdLrXV3E%2BKZ760ConDxPLJluFBCANo\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a64b7eb6ce745012-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "kday",
+    "email": "eric59@example.org",
+    "phone": "988-371-5243x72071",
+    "website": "thomas-burke.info",
+    "address": {
+      "street": "Gonzales Court",
+      "suite": "Apt. 847",
+      "city": "New Barbarashire",
+      "zipcode": "32419"
+    },
+    "company": {
+      "name": "Watts, Ingram and Taylor",
+      "catchPhrase": "Expanded clear-thinking adapter",
+      "bs": "synergize seamless methodologies"
+    },
+    "id": 1
+  }
+}

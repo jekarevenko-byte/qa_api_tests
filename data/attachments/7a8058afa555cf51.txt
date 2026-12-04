@@ -1,0 +1,2 @@
+14:27:57 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Despite population front business.', 'body': 'Another produce attack high beautiful. Weight report low indicate want perform have raise. Example black help scene focus same.'}
+14:27:57 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (114 ms)

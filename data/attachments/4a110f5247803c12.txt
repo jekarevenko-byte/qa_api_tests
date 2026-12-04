@@ -1,2 +1,0 @@
-06:29:12 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Able Congress long baby election look consider PM.', 'body': 'Something loss blood check by radio.'}
-06:29:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (17 ms)

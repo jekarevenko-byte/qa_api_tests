@@ -1,2 +1,0 @@
-06:29:12 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'mlove', 'email': 'benjaminerin@example.org', 'phone': '(902)717-8797x72021', 'website': 'butler.com', 'address': {'street': 'Watkins Garden', 'suite': 'Apt. 112', 'city': 'Jasonchester', 'zipcode': '47556'}, 'company': {'name': 'Rivera Group', 'catchPhrase': 'Reverse-engineered needs-based middleware', 'bs': 'maximize front-end web-readiness'}}
-06:29:13 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (17 ms)

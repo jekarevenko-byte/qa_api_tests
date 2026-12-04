@@ -1,0 +1,2 @@
+14:27:56 [INFO] GET https://jsonplaceholder.typicode.com/posts | params={'userId': 1} body=None
+14:27:57 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts?userId=1  (12 ms)

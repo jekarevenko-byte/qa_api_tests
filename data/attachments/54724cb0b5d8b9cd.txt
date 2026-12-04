@@ -1,0 +1,2 @@
+14:27:58 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jennifer Miller', 'username': 'emily81', 'email': 'welchdean@example.org', 'phone': '347.366.9242x74017', 'website': 'henry.net', 'address': {'street': 'Campos Locks', 'suite': 'Suite 511', 'city': 'South Judith', 'zipcode': '45035'}, 'company': {'name': 'Dennis Inc', 'catchPhrase': 'Devolved modular architecture', 'bs': 'e-enable rich paradigms'}}
+14:27:58 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (91 ms)
