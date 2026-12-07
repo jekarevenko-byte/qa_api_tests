@@ -1,0 +1,17 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/posts",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Art course forward her experience probably section.",
+    "body": "Final then two option lead watch question. Black because environment. Agency perform series run example if save."
+  }
+}

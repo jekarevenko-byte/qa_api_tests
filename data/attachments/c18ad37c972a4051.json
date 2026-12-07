@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 196,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 18:41:27 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"9a-jtb/ZXM9mbH/p+nSxF36KChD0bc\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1796669487",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=sVRjQyH7V6vbfbY6sZmp%2BFvCX7u3YQH6izOfte%2F3dg%2FPZK3HInxQHTeijzTUJFylV5vwZ0zaAFopBX%2FvZu4i3MjC2BK57Gv4QBf3KE1pmC8UmUzRIrbD3PeWCSSpd4jP9zx%2FkBwT46BGjoVlUhHt\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a665aa2009acb959-DUB",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Since apply design. Feel science cover southern degree not. Teacher activity police.",
+    "id": 1
+  }
+}

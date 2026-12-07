@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Jacob Jackson",
+    "username": "coopertravis",
+    "email": "xaviersanford@example.org",
+    "phone": "571.741.2616x826",
+    "website": "rowland.com",
+    "address": {
+      "street": "Warner Burg",
+      "suite": "Suite 848",
+      "city": "West Ryan",
+      "zipcode": "75774"
+    },
+    "company": {
+      "name": "Perry Ltd",
+      "catchPhrase": "Universal attitude-oriented encryption",
+      "bs": "productize synergistic e-business"
+    }
+  }
+}

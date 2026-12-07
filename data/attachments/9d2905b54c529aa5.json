@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 194,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 18:41:29 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "453",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c5-l5ZtOSKvbOyNHmEXqLd4KtDb1Jk\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1796669487",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=MX3oETwt6M%2F%2FOu%2BPjDm0vIh3IuBkOK5hgOud9f6RzznQIfNKCHr8PO9JAeBclCVrABz%2FoEghBrkXMBD%2FLaiKFHNNssk25bvyhebgkNAtRpkytPU7VBIb3uRaX0xD2Zz3g0yyakl02Lvccnbt3XTS\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a665aa317a0cbe09-DUB",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Dr. Taylor Lee PhD",
+    "username": "pollardbreanna",
+    "email": "qa@example.com",
+    "phone": "571.517.5303x85327",
+    "website": "barron.com",
+    "address": {
+      "street": "Elizabeth Crescent",
+      "suite": "Suite 590",
+      "city": "East Lori",
+      "zipcode": "62571"
+    },
+    "company": {
+      "name": "Green, Lynch and Bond",
+      "catchPhrase": "Sharable zero tolerance secured line",
+      "bs": "productize 24/7 initiatives"
+    },
+    "id": 11
+  }
+}

@@ -1,0 +1,2 @@
+18:41:26 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Week require road. Laugh early travel year free common member lawyer. Yet sign health small resource coach be.'}
+18:41:26 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (375 ms)

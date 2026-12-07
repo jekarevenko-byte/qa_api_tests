@@ -1,0 +1,2 @@
+18:41:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jacob Jackson', 'username': 'coopertravis', 'email': 'xaviersanford@example.org', 'phone': '571.741.2616x826', 'website': 'rowland.com', 'address': {'street': 'Warner Burg', 'suite': 'Suite 848', 'city': 'West Ryan', 'zipcode': '75774'}, 'company': {'name': 'Perry Ltd', 'catchPhrase': 'Universal attitude-oriented encryption', 'bs': 'productize synergistic e-business'}}
+18:41:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (196 ms)

@@ -1,2 +1,0 @@
-14:27:57 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Represent main concern investment. Smile last lay pass. Paper as check about.'}
-14:27:57 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (97 ms)

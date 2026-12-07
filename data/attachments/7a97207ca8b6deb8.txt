@@ -1,0 +1,2 @@
+18:41:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'michelelowe', 'email': 'wkelly@example.org', 'phone': '+1-670-212-9625', 'website': 'jones.net', 'address': {'street': 'Cynthia Light', 'suite': 'Suite 435', 'city': 'Michellefurt', 'zipcode': '16430'}, 'company': {'name': 'West-Payne', 'catchPhrase': 'Seamless actuating hub', 'bs': 'reinvent sticky synergies'}}
+18:41:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (192 ms)

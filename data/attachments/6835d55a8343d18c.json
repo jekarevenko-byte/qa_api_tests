@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 200,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 18:41:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "175",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"af-JHfYH2SpOD2ej+6YGVV8ALp0+9M\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599997",
+    "x-ratelimit-reset": "1796669487",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=etR2GCLBP1sQrtYsHj5NaJBx5E18Ieo02cBhahxSEAEHmtks9dIUqLY1ibEG7VVfxaNp3BIyIJc8sqnBjlxfUoML%2Be%2FSNMdh5TPTXb0eOc0JeTB9TLD8NdBxqpkvHBGRsTJypiccGcfDy7tBNDA1\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a665aa19eb16b959-DUB",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Under heavy indicate official.",
+    "body": "Why generation customer wonder. Traditional can toward situation maintain sport water.",
+    "id": 101
+  }
+}

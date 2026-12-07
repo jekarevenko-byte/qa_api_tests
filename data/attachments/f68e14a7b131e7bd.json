@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 381,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 18:41:30 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1aa-gLsSawqZE1eRctmbZ7vgJZs66OQ\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599985",
+    "x-ratelimit-reset": "1796669487",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=WOKgtykwyNZigsvfGSRg9bd9lIBGVOOY9JAkHOKbr7PLGHvBs3YwA6hWKkJEnn0sezLEJrJBbOUH9n%2Baol1dVLbvKXBeQUDG3qpvFrAgZIyDuRwYU2d3F83gvEGt20CNotVLSOP0Mtj64IeyULvp\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a665aa32bb70be09-DUB",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "vanessa19",
+    "email": "timothydiaz@example.org",
+    "phone": "881-604-8036x75444",
+    "website": "smith.com",
+    "address": {
+      "street": "Taylor Radial",
+      "suite": "Suite 273",
+      "city": "Powellchester",
+      "zipcode": "48949"
+    },
+    "company": {
+      "name": "Adkins-Davis",
+      "catchPhrase": "Realigned regional algorithm",
+      "bs": "benchmark wireless ROI"
+    },
+    "id": 1
+  }
+}

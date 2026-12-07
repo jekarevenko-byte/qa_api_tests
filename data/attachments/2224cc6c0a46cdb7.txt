@@ -1,0 +1,2 @@
+18:41:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Dr. Taylor Lee PhD', 'username': 'pollardbreanna', 'email': 'qa@example.com', 'phone': '571.517.5303x85327', 'website': 'barron.com', 'address': {'street': 'Elizabeth Crescent', 'suite': 'Suite 590', 'city': 'East Lori', 'zipcode': '62571'}, 'company': {'name': 'Green, Lynch and Bond', 'catchPhrase': 'Sharable zero tolerance secured line', 'bs': 'productize 24/7 initiatives'}}
+18:41:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (194 ms)

@@ -1,2 +1,0 @@
-14:27:57 [INFO] PATCH https://jsonplaceholder.typicode.com/posts/1 | params=None body={'title': 'Patched Title'}
-14:27:58 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (112 ms)

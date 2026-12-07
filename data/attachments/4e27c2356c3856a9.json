@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 192,
+  "headers": {
+    "Date": "Mon, 07 Dec 2026 18:41:29 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "415",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"19f-H2A6AMnK3MYmyDCD7oL0xcnfpYM\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1796669487",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=OD2udCyy8civh3qkIhE7r30PT%2Bs6gf%2FmcHFiWSy57vI0%2FQ3QsDydPuQb0UQXrmiH85BykAVWmKGIl9NV%2FZD9nOIYzctBCfPu63im%2FdVSDlS99DxK%2FXA27%2BdiMMRxIRoWXFtVn%2FYINCoi2Ot2vwpk\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a665aa304897be09-DUB",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "michelelowe",
+    "email": "wkelly@example.org",
+    "phone": "+1-670-212-9625",
+    "website": "jones.net",
+    "address": {
+      "street": "Cynthia Light",
+      "suite": "Suite 435",
+      "city": "Michellefurt",
+      "zipcode": "16430"
+    },
+    "company": {
+      "name": "West-Payne",
+      "catchPhrase": "Seamless actuating hub",
+      "bs": "reinvent sticky synergies"
+    },
+    "id": 11
+  }
+}
