@@ -1,0 +1,2 @@
+17:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jacob Miller', 'username': 'gateslindsey', 'email': 'josephpadilla@example.net', 'phone': '422-784-4874x56809', 'website': 'adams.com', 'address': {'street': 'Banks Cove', 'suite': 'Apt. 620', 'city': 'South Sherrifort', 'zipcode': '91158'}, 'company': {'name': 'Anderson-Odonnell', 'catchPhrase': 'Realigned static pricing structure', 'bs': 'orchestrate ubiquitous initiatives'}}
+17:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (128 ms)

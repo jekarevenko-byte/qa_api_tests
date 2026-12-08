@@ -1,2 +1,0 @@
-18:41:26 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Since apply design. Feel science cover southern degree not. Teacher activity police.'}
-18:41:27 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (196 ms)

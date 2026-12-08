@@ -1,2 +1,0 @@
-18:41:26 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Art course forward her experience probably section.', 'body': 'Final then two option lead watch question. Black because environment. Agency perform series run example if save.'}
-18:41:26 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (195 ms)

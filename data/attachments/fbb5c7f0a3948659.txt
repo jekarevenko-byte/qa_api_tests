@@ -1,0 +1,2 @@
+17:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Austin Robbins', 'username': 'ilopez', 'email': 'katherinetaylor@example.com', 'phone': '459-879-8741', 'website': 'martin-shea.com', 'address': {'street': 'Kennedy Gateway', 'suite': 'Suite 272', 'city': 'East Jessica', 'zipcode': '77454'}, 'company': {'name': 'Richardson, Sanchez and Conner', 'catchPhrase': 'Polarized composite support', 'bs': 'repurpose world-class portals'}}
+17:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (62 ms)

@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "kjohnson",
+    "email": "jasonclark@example.com",
+    "phone": "(317)731-9041",
+    "website": "vega.biz",
+    "address": {
+      "street": "Anthony Pines",
+      "suite": "Suite 946",
+      "city": "Millerview",
+      "zipcode": "29035"
+    },
+    "company": {
+      "name": "Wyatt Inc",
+      "catchPhrase": "Total zero administration middleware",
+      "bs": "syndicate world-class experiences"
+    }
+  }
+}

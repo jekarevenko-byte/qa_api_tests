@@ -1,2 +1,0 @@
-18:41:26 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Under heavy indicate official.', 'body': 'Why generation customer wonder. Traditional can toward situation maintain sport water.'}
-18:41:26 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (200 ms)

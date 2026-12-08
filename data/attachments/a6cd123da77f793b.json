@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "murphyhannah",
+    "email": "davidabbott@example.net",
+    "phone": "202-622-6798",
+    "website": "roberts.com",
+    "address": {
+      "street": "Jonathan Canyon",
+      "suite": "Apt. 008",
+      "city": "Rebeccaside",
+      "zipcode": "50338"
+    },
+    "company": {
+      "name": "Moore, Dorsey and Peters",
+      "catchPhrase": "Compatible tangible Graphical User Interface",
+      "bs": "implement distributed web services"
+    }
+  }
+}

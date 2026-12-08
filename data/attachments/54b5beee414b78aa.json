@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 53,
+  "headers": {
+    "Date": "Tue, 08 Dec 2026 17:47:41 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "194",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"c2-5wPcKfoqXO0A4rwvNeLVrZgOWvY\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599996",
+    "x-ratelimit-reset": "1796752822",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=d4XCDXnvtd7TY0Bdb0DF4XOpGyVk8hVArbGTB%2FZYv%2F2gdVm2frNTGRbdB%2BhjVDrevOUoQEqsQyiDse%2BxrOqLbJxaHwxmcNMmsWNx8%2F7Os%2FiI0Kx6eDGClny1hggPsrq2xAePcT9ne5HZL0te6ho2\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a66d98c0b92c1867-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Bar few word best view fast.",
+    "body": "Situation page with sense unit accept ok. Easy follow large. Trip evidence despite system staff wide staff.",
+    "id": 101
+  }
+}

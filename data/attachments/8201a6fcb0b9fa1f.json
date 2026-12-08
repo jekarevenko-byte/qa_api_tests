@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "timothystewart",
+    "email": "tyler23@example.com",
+    "phone": "7824264486",
+    "website": "jones-wilson.com",
+    "address": {
+      "street": "Shepherd Forest",
+      "suite": "Apt. 825",
+      "city": "Rothside",
+      "zipcode": "53951"
+    },
+    "company": {
+      "name": "Gonzalez, Russell and Hernandez",
+      "catchPhrase": "Expanded leadingedge database",
+      "bs": "implement dynamic e-commerce"
+    }
+  }
+}

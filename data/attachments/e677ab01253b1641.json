@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 66,
+  "headers": {
+    "Date": "Tue, 08 Dec 2026 17:47:42 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c0-cjfQR6PLx6GbtrdO2Rmb7V48qPc\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599985",
+    "x-ratelimit-reset": "1796752822",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=8fTvSVvz%2BdfUpK2MNoMn7wTJDzgCVT936gDIo01olfmglcVgZnYRkc0o%2FyxJ1625xLZPFr87HZ6XL%2Flm9qLmU5xz2vU2Q2%2FFhFZR5T1FJbakI%2F42vwISE7mNwBziD9ScncLdQ1NxcX0prKyXVw8N\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a66d98c788996c1a-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "timothystewart",
+    "email": "tyler23@example.com",
+    "phone": "7824264486",
+    "website": "jones-wilson.com",
+    "address": {
+      "street": "Shepherd Forest",
+      "suite": "Apt. 825",
+      "city": "Rothside",
+      "zipcode": "53951"
+    },
+    "company": {
+      "name": "Gonzalez, Russell and Hernandez",
+      "catchPhrase": "Expanded leadingedge database",
+      "bs": "implement dynamic e-commerce"
+    },
+    "id": 1
+  }
+}

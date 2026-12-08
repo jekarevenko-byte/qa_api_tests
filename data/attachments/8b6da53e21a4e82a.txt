@@ -1,2 +1,0 @@
-18:41:29 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'vanessa19', 'email': 'timothydiaz@example.org', 'phone': '881-604-8036x75444', 'website': 'smith.com', 'address': {'street': 'Taylor Radial', 'suite': 'Suite 273', 'city': 'Powellchester', 'zipcode': '48949'}, 'company': {'name': 'Adkins-Davis', 'catchPhrase': 'Realigned regional algorithm', 'bs': 'benchmark wireless ROI'}}
-18:41:30 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (381 ms)
