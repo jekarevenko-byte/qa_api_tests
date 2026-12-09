@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Tina Fox",
+    "username": "natalievargas",
+    "email": "ggibbs@example.net",
+    "phone": "+1-208-869-5686x5337",
+    "website": "pacheco.com",
+    "address": {
+      "street": "Sabrina Unions",
+      "suite": "Suite 795",
+      "city": "Ryanport",
+      "zipcode": "96369"
+    },
+    "company": {
+      "name": "Leonard Inc",
+      "catchPhrase": "Mandatory responsive algorithm",
+      "bs": "facilitate seamless methodologies"
+    }
+  }
+}

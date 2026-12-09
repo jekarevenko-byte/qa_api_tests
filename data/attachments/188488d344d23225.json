@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 92,
+  "headers": {
+    "Date": "Wed, 09 Dec 2026 20:07:43 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "436",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b4-+SgS44whrSjD6ewU+eLATf4Uoms\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1796850022",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=79ytxhY%2BrScC1fdZlVefZcVIqoLVlGJv66cWIZAIC%2BK6swn8%2B7TSTfdsJxHRUCCilbRL5wTN1L1WNKkYc%2B1g6lhdqZ%2F5ym4Bwr80mnspgfoHQuHPpntMYTNRPQ%2Fesy68frWcaWvUJsBi2nb4qcJd\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a676a342ad5b63ba-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "wjones",
+    "email": "gbaxter@example.net",
+    "phone": "001-361-495-3112x77038",
+    "website": "sanchez.com",
+    "address": {
+      "street": "Perez Heights",
+      "suite": "Apt. 767",
+      "city": "Port Nancymouth",
+      "zipcode": "04942"
+    },
+    "company": {
+      "name": "Williams Inc",
+      "catchPhrase": "Digitized well-modulated extranet",
+      "bs": "engage integrated eyeballs"
+    },
+    "id": 11
+  }
+}

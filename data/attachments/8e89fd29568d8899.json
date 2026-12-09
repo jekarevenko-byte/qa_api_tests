@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 249,
+  "headers": {
+    "Date": "Wed, 09 Dec 2026 20:07:42 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"bc-5BMlrCtWZKaGrsmL+fnWHdE3XKA\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1796850022",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=BWPXPg9ciqbhsq6mNjZbQnBWLSl4jI9%2BXuSmD0LXoQ93U3ir9GHF%2FI4nY3u9aTR10LjYuRjZbyOR8a5BOMrvbuD9dj3mW4D5GBa6zu48t6IXyqCtMi194SGs%2BDDSkOaZi0CwPt%2BwOap5dbOARBb8\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a676a3386abb1dcf-ARN",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Process son stand ever until artist. Thought citizen remember fire because time subject cover. Pm as cold shake close.",
+    "id": 1
+  }
+}

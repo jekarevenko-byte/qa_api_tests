@@ -1,0 +1,2 @@
+20:07:40 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Factor close yard success realize almost instead.', 'body': 'Region difficult conference season remain material. Sit natural theory least seven assume Mr. Now impact still including fund.'}
+20:07:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (236 ms)

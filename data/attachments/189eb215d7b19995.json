@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 88,
+  "headers": {
+    "Date": "Wed, 09 Dec 2026 20:07:43 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "434",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b2-uw7KeoTX6In8SeiVBl7XBepr4NE\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599988",
+    "x-ratelimit-reset": "1796850022",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HYLOwctcWiCcr3hoPNZ%2BoRTWyWW7exDcgjc7Hcjr0jZTJX%2B6wfq9nxa44055Q28lUEd5HLQW%2BssSnC5x1wqDF2K%2BekXQByTqMiFDI%2FOxnVvliMLr2PrWKh4H%2BoexOyAPhS7Pl%2Bxr82fXGXUrTipo\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a676a3422a0063ba-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Tina Fox",
+    "username": "natalievargas",
+    "email": "ggibbs@example.net",
+    "phone": "+1-208-869-5686x5337",
+    "website": "pacheco.com",
+    "address": {
+      "street": "Sabrina Unions",
+      "suite": "Suite 795",
+      "city": "Ryanport",
+      "zipcode": "96369"
+    },
+    "company": {
+      "name": "Leonard Inc",
+      "catchPhrase": "Mandatory responsive algorithm",
+      "bs": "facilitate seamless methodologies"
+    },
+    "id": 11
+  }
+}

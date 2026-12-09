@@ -1,2 +1,0 @@
-17:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Isabel Hogan', 'username': 'scott26', 'email': 'qa@example.com', 'phone': '(218)513-9968', 'website': 'perez-ellis.org', 'address': {'street': 'Rickey Canyon', 'suite': 'Suite 545', 'city': 'West David', 'zipcode': '54321'}, 'company': {'name': 'Gilmore-Brock', 'catchPhrase': 'Distributed radical firmware', 'bs': 'envisioneer distributed action-items'}}
-17:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (59 ms)

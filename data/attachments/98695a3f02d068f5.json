@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "wjones",
+    "email": "gbaxter@example.net",
+    "phone": "001-361-495-3112x77038",
+    "website": "sanchez.com",
+    "address": {
+      "street": "Perez Heights",
+      "suite": "Apt. 767",
+      "city": "Port Nancymouth",
+      "zipcode": "04942"
+    },
+    "company": {
+      "name": "Williams Inc",
+      "catchPhrase": "Digitized well-modulated extranet",
+      "bs": "engage integrated eyeballs"
+    }
+  }
+}

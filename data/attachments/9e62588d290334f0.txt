@@ -1,2 +1,0 @@
-17:47:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Me simply program very manager receive.', 'body': 'Sort discover actually course news beautiful professional. Lawyer marriage this television develop finish. Act debate challenge herself care.'}
-17:47:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (119 ms)

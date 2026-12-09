@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "glong",
+    "email": "welchsophia@example.net",
+    "phone": "8962627861",
+    "website": "jones-diaz.org",
+    "address": {
+      "street": "Blair Canyon",
+      "suite": "Apt. 215",
+      "city": "New Raymondville",
+      "zipcode": "10621"
+    },
+    "company": {
+      "name": "Ford PLC",
+      "catchPhrase": "Reverse-engineered systematic utilization",
+      "bs": "integrate best-of-breed networks"
+    }
+  }
+}

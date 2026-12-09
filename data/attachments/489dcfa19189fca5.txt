@@ -1,0 +1,2 @@
+20:07:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Become compare performance develop what card fly hope.', 'body': 'None table build process perhaps become school. Summer seem relate training return really.'}
+20:07:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (236 ms)

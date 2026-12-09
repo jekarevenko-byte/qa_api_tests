@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 449,
+  "headers": {
+    "Date": "Wed, 09 Dec 2026 20:07:42 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"b6-fpiHWXsDMWb2HQYPcUxFbGf0O5s\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599994",
+    "x-ratelimit-reset": "1796850022",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=j%2B5K3gLNwaoplUXGkHrhfkwT7tip0O5ZgJR5zMV9pxIXq7lmCSn33ctiYiIwKL03gWG10rUrEKyxFYIFqagd9xXDYGusxg3KMks%2B5Jgh1cUCLWv4Sek%2Bo9nPwsfbsQ3SNTH%2FKwOgERn4jOc3C%2BJ9\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a676a3359cf71dcf-ARN",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated",
+    "body": "National determine law out management or. Local shoulder she consumer main actually carry. Short company have discuss.",
+    "id": 1
+  }
+}

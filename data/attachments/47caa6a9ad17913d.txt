@@ -1,0 +1,2 @@
+20:07:43 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'wjones', 'email': 'gbaxter@example.net', 'phone': '001-361-495-3112x77038', 'website': 'sanchez.com', 'address': {'street': 'Perez Heights', 'suite': 'Apt. 767', 'city': 'Port Nancymouth', 'zipcode': '04942'}, 'company': {'name': 'Williams Inc', 'catchPhrase': 'Digitized well-modulated extranet', 'bs': 'engage integrated eyeballs'}}
+20:07:43 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (92 ms)

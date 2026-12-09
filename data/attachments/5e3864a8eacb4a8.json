@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 81,
+  "headers": {
+    "Date": "Wed, 09 Dec 2026 20:07:44 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b7-c5ZSk3kCRQJvGjOJJpMvA9kj3/0\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1796850022",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=nu04i7vmN8a87r5GQjr0g0EuiHWt8Aof3TW9yWjpLnMfwyqM4kP9Y0eZazSaPfAu3j0of4wn8Cg2WXCqd0uH45SQ670Iu41TQZ1cE3cL805MdOhQZooHSPipYIEHkMT4ST2h1o4mhUB7cHlCFwE8\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a676a34468d963ba-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "glong",
+    "email": "welchsophia@example.net",
+    "phone": "8962627861",
+    "website": "jones-diaz.org",
+    "address": {
+      "street": "Blair Canyon",
+      "suite": "Apt. 215",
+      "city": "New Raymondville",
+      "zipcode": "10621"
+    },
+    "company": {
+      "name": "Ford PLC",
+      "catchPhrase": "Reverse-engineered systematic utilization",
+      "bs": "integrate best-of-breed networks"
+    },
+    "id": 1
+  }
+}

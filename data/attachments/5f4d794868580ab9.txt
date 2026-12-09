@@ -1,2 +1,0 @@
-17:47:42 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'kjohnson', 'email': 'jasonclark@example.com', 'phone': '(317)731-9041', 'website': 'vega.biz', 'address': {'street': 'Anthony Pines', 'suite': 'Suite 946', 'city': 'Millerview', 'zipcode': '29035'}, 'company': {'name': 'Wyatt Inc', 'catchPhrase': 'Total zero administration middleware', 'bs': 'syndicate world-class experiences'}}
-17:47:42 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (65 ms)

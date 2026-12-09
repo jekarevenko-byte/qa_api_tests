@@ -1,2 +1,0 @@
-17:47:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Bar few word best view fast.', 'body': 'Situation page with sense unit accept ok. Easy follow large. Trip evidence despite system staff wide staff.'}
-17:47:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (53 ms)
