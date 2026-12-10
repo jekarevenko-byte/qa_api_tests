@@ -1,0 +1,2 @@
+22:05:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Thomas Valentine', 'username': 'pcox', 'email': 'lpatterson@example.org', 'phone': '250-900-3581x910', 'website': 'cordova.com', 'address': {'street': 'Jimmy Way', 'suite': 'Apt. 485', 'city': 'East Matthewfurt', 'zipcode': '13132'}, 'company': {'name': 'Mendez-Gardner', 'catchPhrase': 'Reactive transitional forecast', 'bs': 'extend sticky action-items'}}
+22:05:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (175 ms)

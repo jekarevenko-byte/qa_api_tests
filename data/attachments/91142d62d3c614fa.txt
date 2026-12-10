@@ -1,2 +1,0 @@
-20:07:39 [INFO] GET https://jsonplaceholder.typicode.com/posts/1 | params=None body=None
-20:07:39 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (129 ms)

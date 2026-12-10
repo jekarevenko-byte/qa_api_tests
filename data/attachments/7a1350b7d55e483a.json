@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "thorntoncarrie",
+    "email": "jeffreyjohnson@example.com",
+    "phone": "683.929.8138",
+    "website": "peters.com",
+    "address": {
+      "street": "Hatfield Trail",
+      "suite": "Apt. 312",
+      "city": "Lake Wendyfort",
+      "zipcode": "62877"
+    },
+    "company": {
+      "name": "West, Moody and Johnson",
+      "catchPhrase": "Down-sized mobile matrices",
+      "bs": "grow virtual convergence"
+    }
+  }
+}

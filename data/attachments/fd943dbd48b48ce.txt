@@ -1,0 +1,2 @@
+22:05:16 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'thorntoncarrie', 'email': 'jeffreyjohnson@example.com', 'phone': '683.929.8138', 'website': 'peters.com', 'address': {'street': 'Hatfield Trail', 'suite': 'Apt. 312', 'city': 'Lake Wendyfort', 'zipcode': '62877'}, 'company': {'name': 'West, Moody and Johnson', 'catchPhrase': 'Down-sized mobile matrices', 'bs': 'grow virtual convergence'}}
+22:05:16 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (173 ms)

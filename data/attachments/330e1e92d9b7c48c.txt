@@ -1,2 +1,0 @@
-20:07:43 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Tina Fox', 'username': 'natalievargas', 'email': 'ggibbs@example.net', 'phone': '+1-208-869-5686x5337', 'website': 'pacheco.com', 'address': {'street': 'Sabrina Unions', 'suite': 'Suite 795', 'city': 'Ryanport', 'zipcode': '96369'}, 'company': {'name': 'Leonard Inc', 'catchPhrase': 'Mandatory responsive algorithm', 'bs': 'facilitate seamless methodologies'}}
-20:07:43 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (88 ms)

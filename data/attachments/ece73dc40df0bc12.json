@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "allisongina",
+    "email": "youngkatrina@example.org",
+    "phone": "(349)506-1906x80061",
+    "website": "schmidt-escobar.com",
+    "address": {
+      "street": "Maria Cliff",
+      "suite": "Apt. 395",
+      "city": "Michaelside",
+      "zipcode": "97652"
+    },
+    "company": {
+      "name": "Miller-Perez",
+      "catchPhrase": "Business-focused explicit encryption",
+      "bs": "incubate value-added web-readiness"
+    }
+  }
+}

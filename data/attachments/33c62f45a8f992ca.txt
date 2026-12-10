@@ -1,2 +1,0 @@
-20:07:41 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'National determine law out management or. Local shoulder she consumer main actually carry. Short company have discuss.'}
-20:07:42 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (449 ms)

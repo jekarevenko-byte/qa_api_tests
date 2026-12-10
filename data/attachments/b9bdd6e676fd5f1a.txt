@@ -1,2 +1,0 @@
-20:07:43 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'bennettcory', 'email': 'jacob05@example.org', 'phone': '350-947-8407', 'website': 'reynolds.biz', 'address': {'street': 'Mitchell Meadow', 'suite': 'Suite 242', 'city': 'West Adamport', 'zipcode': '80842'}, 'company': {'name': 'Wilson and Sons', 'catchPhrase': 'Visionary 4thgeneration capacity', 'bs': 'implement granular eyeballs'}}
-20:07:44 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (85 ms)

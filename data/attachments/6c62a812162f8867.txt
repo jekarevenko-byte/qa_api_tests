@@ -1,2 +1,0 @@
-20:07:44 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'glong', 'email': 'welchsophia@example.net', 'phone': '8962627861', 'website': 'jones-diaz.org', 'address': {'street': 'Blair Canyon', 'suite': 'Apt. 215', 'city': 'New Raymondville', 'zipcode': '10621'}, 'company': {'name': 'Ford PLC', 'catchPhrase': 'Reverse-engineered systematic utilization', 'bs': 'integrate best-of-breed networks'}}
-20:07:44 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (81 ms)

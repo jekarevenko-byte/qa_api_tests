@@ -1,2 +1,0 @@
-20:07:43 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jessica Thompson', 'username': 'mario36', 'email': 'tommy70@example.org', 'phone': '+1-418-247-3894', 'website': 'moore.com', 'address': {'street': 'Michael Garden', 'suite': 'Suite 860', 'city': 'North Debraton', 'zipcode': '99909'}, 'company': {'name': 'Gregory-Cooley', 'catchPhrase': 'Configurable logistical projection', 'bs': 'productize open-source ROI'}}
-20:07:43 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (83 ms)

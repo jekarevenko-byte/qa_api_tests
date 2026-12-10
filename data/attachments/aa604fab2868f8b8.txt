@@ -1,0 +1,2 @@
+22:05:12 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Hit fill style him field.', 'body': 'Add could first poor. Sense around interesting budget. Child second whose true former other.'}
+22:05:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (323 ms)

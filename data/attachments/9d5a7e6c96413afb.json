@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 323,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 22:05:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "176",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"b0-OJ2oPbmym0gPqvP6OQXeBQuwKJg\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599997",
+    "x-ratelimit-reset": "1796942356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=TD7%2FrkFBbCGAP1JM4l%2FsjP2IRR0cE6dUVYg1e8cBULZv1KgGK%2BKtegKI%2Bhr9O7ljds6lEWYvJR%2BijOaw9vT%2FHu7V7uFcJh4FlknsLNmKbhK1%2B7hM8GFGadwKp5eQutelzNoKAwatKcTAq8QpLhYX\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67f8cba4b444922-LHR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Hit fill style him field.",
+    "body": "Add could first poor. Sense around interesting budget. Child second whose true former other.",
+    "id": 101
+  }
+}

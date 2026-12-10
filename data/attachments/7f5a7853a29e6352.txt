@@ -1,0 +1,2 @@
+22:05:16 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Amber Glenn', 'username': 'jamesbailey', 'email': 'qa@example.com', 'phone': '(624)634-9421x82762', 'website': 'gonzales-price.biz', 'address': {'street': 'Gordon Brook', 'suite': 'Apt. 686', 'city': 'Jennifershire', 'zipcode': '91032'}, 'company': {'name': 'Maldonado PLC', 'catchPhrase': 'Function-based multimedia portal', 'bs': 'leverage synergistic users'}}
+22:05:16 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (175 ms)

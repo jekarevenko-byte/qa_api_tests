@@ -1,2 +1,0 @@
-20:07:43 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Hannah Walker', 'username': 'turnerjacqueline', 'email': 'qa@example.com', 'phone': '645-315-9879', 'website': 'henson.com', 'address': {'street': 'Rodriguez Forest', 'suite': 'Apt. 646', 'city': 'Jesuschester', 'zipcode': '32124'}, 'company': {'name': 'Doyle, Morrison and Taylor', 'catchPhrase': 'Up-sized global leverage', 'bs': 'utilize strategic web-readiness'}}
-20:07:43 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (85 ms)

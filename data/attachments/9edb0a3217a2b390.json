@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 175,
+  "headers": {
+    "Date": "Thu, 10 Dec 2026 22:05:16 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "436",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b4-+Z7GafkCHNuEc3SloODAZHb6ShA\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1796942356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=GAJg0gy37WKazmvYIALBKYmKZqfzObbjP96oWDB9ylXpnrtYqbyxanIIluBdjTqmRH6K3jqhYMkLY89fH%2B1P8vRxXDwbjh5iLhhSNxNsDx0DDkZUjhWtPruD5L5wklt1O4Nsm85kL3pJHsrX6XpI\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a67f8ccfcf1986d0-LHR",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Amber Glenn",
+    "username": "jamesbailey",
+    "email": "qa@example.com",
+    "phone": "(624)634-9421x82762",
+    "website": "gonzales-price.biz",
+    "address": {
+      "street": "Gordon Brook",
+      "suite": "Apt. 686",
+      "city": "Jennifershire",
+      "zipcode": "91032"
+    },
+    "company": {
+      "name": "Maldonado PLC",
+      "catchPhrase": "Function-based multimedia portal",
+      "bs": "leverage synergistic users"
+    },
+    "id": 11
+  }
+}
