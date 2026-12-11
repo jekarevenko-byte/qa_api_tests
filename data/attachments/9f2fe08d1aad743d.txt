@@ -1,0 +1,2 @@
+22:58:29 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'ili', 'email': 'jennifermiller@example.net', 'phone': '(773)995-1285', 'website': 'webb.com', 'address': {'street': 'Darlene Ford', 'suite': 'Apt. 437', 'city': 'Parkerview', 'zipcode': '71190'}, 'company': {'name': 'Ochoa Ltd', 'catchPhrase': 'Enterprise-wide modular model', 'bs': 'transform global channels'}}
+22:58:29 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (149 ms)

@@ -1,2 +1,0 @@
-22:05:16 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'allisongina', 'email': 'youngkatrina@example.org', 'phone': '(349)506-1906x80061', 'website': 'schmidt-escobar.com', 'address': {'street': 'Maria Cliff', 'suite': 'Apt. 395', 'city': 'Michaelside', 'zipcode': '97652'}, 'company': {'name': 'Miller-Perez', 'catchPhrase': 'Business-focused explicit encryption', 'bs': 'incubate value-added web-readiness'}}
-22:05:16 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (180 ms)

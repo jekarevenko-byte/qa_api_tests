@@ -1,0 +1,2 @@
+22:58:28 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Christopher Beck', 'username': 'ortizcaleb', 'email': 'jamesmurphy@example.org', 'phone': '611.393.8607x2895', 'website': 'garcia-potter.com', 'address': {'street': 'Jeffrey Landing', 'suite': 'Apt. 254', 'city': 'Port Mariachester', 'zipcode': '36484'}, 'company': {'name': 'Hogan, Fritz and Coleman', 'catchPhrase': 'User-centric web-enabled secured line', 'bs': 'enhance web-enabled mindshare'}}
+22:58:28 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (46 ms)

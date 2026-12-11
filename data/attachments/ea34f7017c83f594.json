@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 49,
+  "headers": {
+    "Date": "Fri, 11 Dec 2026 22:58:28 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"92-YCLbWdYeDvwRklo13gwms0zlixk\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1797032356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=taifZem%2FZSbR7e2FwVEAOtqmhZCJyTBEUUguh4IHd6G2TRh6ftvnPPBB8LKydSI%2F3OWcEWWU6MUD7eYIL8AVuSBur3SiacALfW6P8vdH4CUoRtomI2%2FPaGT9Gu%2BMUb8JxLQMS3107yCKkTcG82wk\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a688181f3a079007-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Develop none when item live. Address let onto concern before guess discover.",
+    "id": 1
+  }
+}

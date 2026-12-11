@@ -1,0 +1,2 @@
+22:58:28 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Stock thought continue nice.', 'body': 'Face could statement treat west health per administration. Record home movie western past. Arrive car push worry range age above.'}
+22:58:28 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (50 ms)

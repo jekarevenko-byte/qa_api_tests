@@ -1,0 +1,2 @@
+22:58:28 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Hair create late college mind score outside.', 'body': 'Than home yeah say then yourself try significant. Suffer happy pretty.'}
+22:58:28 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (49 ms)

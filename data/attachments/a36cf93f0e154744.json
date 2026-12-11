@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 64,
+  "headers": {
+    "Date": "Fri, 11 Dec 2026 22:58:29 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1bb-tJLSVe08us/OrRCAYpfNGl8bHQQ\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1797032356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=eoVJ5UwRUyBrqzP%2Fch%2BjKD4iE2Fhiig%2FPTqEr6T8uvr44BEWnGfQRglefFRFQ5FMdWFsHmkPc%2FRdKotZc6C2mEHlfBPzAALx7JIk6yrZiD8czPqE8VJs13egpcwLYtH00ImV0zWwZxxp5HBhwnyN\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a68818248d71ed19-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "maxmeyer",
+    "email": "amendoza@example.org",
+    "phone": "291.552.0050x50185",
+    "website": "beasley.com",
+    "address": {
+      "street": "Lawrence Point",
+      "suite": "Apt. 918",
+      "city": "Barryview",
+      "zipcode": "56172"
+    },
+    "company": {
+      "name": "Garcia-Palmer",
+      "catchPhrase": "Visionary bandwidth-monitored Graphic Interface",
+      "bs": "maximize 24/7 experiences"
+    },
+    "id": 1
+  }
+}

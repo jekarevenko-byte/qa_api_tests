@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Mark Rodriguez",
+    "username": "dmiller",
+    "email": "qa@example.com",
+    "phone": "(677)756-5588x03905",
+    "website": "martin-lawrence.com",
+    "address": {
+      "street": "Curtis Port",
+      "suite": "Apt. 336",
+      "city": "Garciamouth",
+      "zipcode": "68987"
+    },
+    "company": {
+      "name": "Ross, Downs and Wilkinson",
+      "catchPhrase": "Proactive executive algorithm",
+      "bs": "engage B2B infrastructures"
+    }
+  }
+}

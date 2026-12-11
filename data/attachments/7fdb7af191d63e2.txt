@@ -1,2 +1,0 @@
-22:05:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'qbrown', 'email': 'christinaburgess@example.org', 'phone': '247.801.9574x26666', 'website': 'newton.com', 'address': {'street': 'James Rapids', 'suite': 'Suite 653', 'city': 'Lake Jacobfurt', 'zipcode': '85047'}, 'company': {'name': 'Barnett-Tate', 'catchPhrase': 'Realigned zero administration instruction set', 'bs': 'transition transparent niches'}}
-22:05:16 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (171 ms)

@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "maxmeyer",
+    "email": "amendoza@example.org",
+    "phone": "291.552.0050x50185",
+    "website": "beasley.com",
+    "address": {
+      "street": "Lawrence Point",
+      "suite": "Apt. 918",
+      "city": "Barryview",
+      "zipcode": "56172"
+    },
+    "company": {
+      "name": "Garcia-Palmer",
+      "catchPhrase": "Visionary bandwidth-monitored Graphic Interface",
+      "bs": "maximize 24/7 experiences"
+    }
+  }
+}

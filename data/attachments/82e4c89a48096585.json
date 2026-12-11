@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 50,
+  "headers": {
+    "Date": "Fri, 11 Dec 2026 22:58:29 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "442",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ba-LpxLZo3WvLO2R650kvGZC8nRZd4\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1797032356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FuwPgoI8sBDPNcAwo7EqC1%2BxgOX49Gi39EQSs9LWL8vOxPhdhELv3BZEKjAfvxThx2tMMtkt1tci8xLBiLjK2m47Fjr8Cwgi45pptdOtRti%2F9xNWHBI4X%2F%2B1hHkLNIO7FC8ev0pb1EHbVQL%2B8J4f\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a68818234f19ed19-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Mark Rodriguez",
+    "username": "dmiller",
+    "email": "qa@example.com",
+    "phone": "(677)756-5588x03905",
+    "website": "martin-lawrence.com",
+    "address": {
+      "street": "Curtis Port",
+      "suite": "Apt. 336",
+      "city": "Garciamouth",
+      "zipcode": "68987"
+    },
+    "company": {
+      "name": "Ross, Downs and Wilkinson",
+      "catchPhrase": "Proactive executive algorithm",
+      "bs": "engage B2B infrastructures"
+    },
+    "id": 11
+  }
+}

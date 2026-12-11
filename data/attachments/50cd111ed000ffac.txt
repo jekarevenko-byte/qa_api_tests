@@ -1,0 +1,2 @@
+22:58:28 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Chad Owens', 'username': 'rebekah04', 'email': 'donaldkelly@example.net', 'phone': '+1-455-539-8039x28389', 'website': 'sullivan-martin.com', 'address': {'street': 'Harper Square', 'suite': 'Suite 588', 'city': 'Rogerport', 'zipcode': '55930'}, 'company': {'name': 'Fox, Hooper and Aguirre', 'catchPhrase': 'Multi-lateral disintermediate protocol', 'bs': 'streamline open-source users'}}
+22:58:28 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (54 ms)

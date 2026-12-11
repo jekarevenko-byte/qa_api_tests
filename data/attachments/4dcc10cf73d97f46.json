@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 50,
+  "headers": {
+    "Date": "Fri, 11 Dec 2026 22:58:28 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "216",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"d8-xGvsny6AlAeOsKRTY4SHclI7ch0\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599996",
+    "x-ratelimit-reset": "1797032356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2FIYYdW13i5%2BLyekV5vwVU99Nxvpr%2BIhheC5Fvnd%2Bop2%2BEC4wfdntCG2iYCVsNSMSO8XjOfRwUZD5LVKRbadCyCMFmyOWDcIvSFJEUz%2FajrWflOS3Nd4XQzAA8T7jj2YeWRL7UU8inxA5emIbriTr\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a688181def2c9007-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Stock thought continue nice.",
+    "body": "Face could statement treat west health per administration. Record home movie western past. Arrive car push worry range age above.",
+    "id": 101
+  }
+}

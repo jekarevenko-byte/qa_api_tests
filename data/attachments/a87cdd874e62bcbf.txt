@@ -1,0 +1,2 @@
+22:58:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Mark Rodriguez', 'username': 'dmiller', 'email': 'qa@example.com', 'phone': '(677)756-5588x03905', 'website': 'martin-lawrence.com', 'address': {'street': 'Curtis Port', 'suite': 'Apt. 336', 'city': 'Garciamouth', 'zipcode': '68987'}, 'company': {'name': 'Ross, Downs and Wilkinson', 'catchPhrase': 'Proactive executive algorithm', 'bs': 'engage B2B infrastructures'}}
+22:58:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (50 ms)

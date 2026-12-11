@@ -1,2 +1,0 @@
-22:05:15 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Christina Jones', 'username': 'whines', 'email': 'rhodeselizabeth@example.com', 'phone': '379-555-2429x785', 'website': 'ramirez.biz', 'address': {'street': 'Lopez Port', 'suite': 'Suite 862', 'city': 'Port Sarah', 'zipcode': '47919'}, 'company': {'name': 'Shea, Harvey and Garcia', 'catchPhrase': 'Compatible coherent contingency', 'bs': 'innovate cutting-edge schemas'}}
-22:05:15 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (336 ms)

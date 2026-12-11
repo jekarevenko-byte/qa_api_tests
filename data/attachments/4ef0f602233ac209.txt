@@ -1,0 +1,2 @@
+22:58:28 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'arieldaniel', 'email': 'ohuynh@example.com', 'phone': '2274493745', 'website': 'adams.net', 'address': {'street': 'Martinez Station', 'suite': 'Suite 431', 'city': 'New Madison', 'zipcode': '02205'}, 'company': {'name': 'Cox, Clark and Ward', 'catchPhrase': 'Optimized fault-tolerant time-frame', 'bs': 'implement efficient portals'}}
+22:58:28 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (56 ms)

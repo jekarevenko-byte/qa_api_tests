@@ -1,2 +1,0 @@
-22:05:12 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Cut expert third carry song throughout.', 'body': 'Past figure church body behind. Son single however scientist receive.'}
-22:05:13 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (168 ms)

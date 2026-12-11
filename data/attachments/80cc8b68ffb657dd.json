@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 56,
+  "headers": {
+    "Date": "Fri, 11 Dec 2026 22:58:28 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "436",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b4-p19/JgovoVhuoh1iha79q8tz5xE\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1797032356",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=87JeIPc5VLIIuysYs9S6P80Fff6mNt%2Fsi37j60Sx9r%2BI1tyo3OaQTNCbYgkLFbK7sCl4YKP1%2Fz28SYB12lUKkA6QTEdwwLCcSk7dxPMqFQahalauVMclXCX6VGAvhPxe30MLQh8L%2BbOeAIgFc7rE\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6881822ed20ed19-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "arieldaniel",
+    "email": "ohuynh@example.com",
+    "phone": "2274493745",
+    "website": "adams.net",
+    "address": {
+      "street": "Martinez Station",
+      "suite": "Suite 431",
+      "city": "New Madison",
+      "zipcode": "02205"
+    },
+    "company": {
+      "name": "Cox, Clark and Ward",
+      "catchPhrase": "Optimized fault-tolerant time-frame",
+      "bs": "implement efficient portals"
+    },
+    "id": 11
+  }
+}
