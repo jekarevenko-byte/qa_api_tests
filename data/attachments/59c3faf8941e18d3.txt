@@ -1,0 +1,2 @@
+00:49:53 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'owilliams', 'email': 'pamela70@example.org', 'phone': '318-586-4016', 'website': 'hinton.com', 'address': {'street': 'Miller Alley', 'suite': 'Apt. 379', 'city': 'South Debra', 'zipcode': '12836'}, 'company': {'name': 'Nguyen Inc', 'catchPhrase': 'Stand-alone bi-directional middleware', 'bs': 'enhance revolutionary infrastructures'}}
+00:49:53 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (112 ms)

@@ -1,0 +1,2 @@
+00:49:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Mr. Nicholas Carson DDS', 'username': 'fpacheco', 'email': 'qa@example.com', 'phone': '828.546.6285', 'website': 'clark-cox.com', 'address': {'street': 'Robert Brook', 'suite': 'Suite 857', 'city': 'East Jameston', 'zipcode': '99839'}, 'company': {'name': 'Gonzalez, Wilson and Warner', 'catchPhrase': 'Right-sized analyzing standardization', 'bs': 'repurpose impactful synergies'}}
+00:49:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (117 ms)

@@ -1,0 +1,2 @@
+00:49:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'woodsteresa', 'email': 'czimmerman@example.org', 'phone': '+1-628-538-2481', 'website': 'woods-wilkerson.com', 'address': {'street': 'Laura Gardens', 'suite': 'Suite 103', 'city': 'New Sandrastad', 'zipcode': '21064'}, 'company': {'name': 'Jones-Newman', 'catchPhrase': 'Organic 3rdgeneration support', 'bs': 'deploy open-source action-items'}}
+00:49:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (116 ms)

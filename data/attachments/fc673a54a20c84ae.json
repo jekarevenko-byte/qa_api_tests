@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 117,
+  "headers": {
+    "Date": "Tue, 15 Dec 2026 00:49:52 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "448",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c0-DTlPFzV4CcV76hdL/hG/PJXSgWI\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599989",
+    "x-ratelimit-reset": "1797298729",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xkz7wSYRTdTiJURq9Vj1Ux%2Bp5ZfmKwr0277MsvZAL7rO%2BoeT50UDkyZLdBQJgNgfmvMSeMCXAe0wLyaNrHkP72be5pjT1Im7RGQXSff94hoCeNIK%2F05eexsWt91NOcpJuFCwoT2rQrOAYR7LRmdX\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6a1736f4e34a0bf-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Veronica Brown",
+    "username": "fostercharles",
+    "email": "pattoncheyenne@example.com",
+    "phone": "+1-392-267-8516x079",
+    "website": "nichols.com",
+    "address": {
+      "street": "Lawson Haven",
+      "suite": "Apt. 166",
+      "city": "New Caleb",
+      "zipcode": "74039"
+    },
+    "company": {
+      "name": "Peterson-Gonzalez",
+      "catchPhrase": "Cross-platform neutral encoding",
+      "bs": "extend scalable architectures"
+    },
+    "id": 11
+  }
+}

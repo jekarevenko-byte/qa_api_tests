@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 116,
+  "headers": {
+    "Date": "Tue, 15 Dec 2026 00:49:52 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "446",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1be-IHrQHUorFBmJ6QZcUQ9F8wfo0Wk\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1797298729",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=61q5wAr5cQ7oiK%2F9I6OCvvjViwsG398lQcwNGpuH0CbHA3BukdkxyXncEoRG%2Bxia07Xn9RybEOe3P74IBD%2B6AV4%2FaS%2BGq3Wd70nRzu5RJ0toel1%2FEuYUty548Uz43JmpEA1%2BW0c3s%2FWYFVNlVaYv\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6a17370df18a0bf-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "woodsteresa",
+    "email": "czimmerman@example.org",
+    "phone": "+1-628-538-2481",
+    "website": "woods-wilkerson.com",
+    "address": {
+      "street": "Laura Gardens",
+      "suite": "Suite 103",
+      "city": "New Sandrastad",
+      "zipcode": "21064"
+    },
+    "company": {
+      "name": "Jones-Newman",
+      "catchPhrase": "Organic 3rdgeneration support",
+      "bs": "deploy open-source action-items"
+    },
+    "id": 11
+  }
+}

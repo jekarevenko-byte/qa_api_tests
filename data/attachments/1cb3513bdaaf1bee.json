@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 93,
+  "headers": {
+    "Date": "Tue, 15 Dec 2026 00:49:51 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "84",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"54-Q4F0v0m61Un0oWEeXiw5MSpLUk4\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599995",
+    "x-ratelimit-reset": "1797298729",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=pZGgGb%2FCWhZkLVCeerU3694%2BGZb8fT8uLNwo6F3tw4xFoKqrLUdYXMd3vdHbZJVHvkGqvlKIZjo%2BvCQk%2BL2uQfBM8tYQ%2Fj%2FG26nsa6bYfQ%2B3XAc5vU52fbap6HgtoYDi7AzXNz5bi4E95SzbuQMF\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6a173670c462b7a-LAX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 3,
+    "title": "My QA Title",
+    "body": "Some body text",
+    "id": 101
+  }
+}

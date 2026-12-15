@@ -1,0 +1,2 @@
+00:49:51 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Think although ground evening leader. Run be family.'}
+00:49:51 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (113 ms)

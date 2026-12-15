@@ -1,0 +1,2 @@
+00:49:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Joshua Johnson', 'username': 'richard90', 'email': 'sara03@example.net', 'phone': '472-697-2082x5308', 'website': 'moody.com', 'address': {'street': 'Aimee Groves', 'suite': 'Apt. 107', 'city': 'New Michael', 'zipcode': '64081'}, 'company': {'name': 'English Ltd', 'catchPhrase': 'Automated 6thgeneration product', 'bs': 'redefine distributed markets'}}
+00:49:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (118 ms)
