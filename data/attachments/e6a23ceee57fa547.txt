@@ -1,2 +1,0 @@
-00:49:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Veronica Brown', 'username': 'fostercharles', 'email': 'pattoncheyenne@example.com', 'phone': '+1-392-267-8516x079', 'website': 'nichols.com', 'address': {'street': 'Lawson Haven', 'suite': 'Apt. 166', 'city': 'New Caleb', 'zipcode': '74039'}, 'company': {'name': 'Peterson-Gonzalez', 'catchPhrase': 'Cross-platform neutral encoding', 'bs': 'extend scalable architectures'}}
-00:49:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (117 ms)

@@ -1,2 +1,0 @@
-00:49:50 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Industry evening amount ten debate.', 'body': 'Year improve how general. Relationship simply goal me state reason.'}
-00:49:51 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (97 ms)

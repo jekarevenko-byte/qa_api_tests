@@ -1,0 +1,2 @@
+01:59:30 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'rodriguezscott', 'email': 'joebrooks@example.com', 'phone': '001-221-346-0000x3745', 'website': 'washington-castillo.com', 'address': {'street': 'Friedman Path', 'suite': 'Suite 681', 'city': 'Shannonbury', 'zipcode': '55525'}, 'company': {'name': 'Mcdowell Ltd', 'catchPhrase': 'Quality-focused exuding algorithm', 'bs': 'visualize compelling methodologies'}}
+01:59:30 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (103 ms)

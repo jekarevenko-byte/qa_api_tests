@@ -1,2 +1,0 @@
-00:49:51 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 3, 'title': 'My QA Title', 'body': 'Some body text'}
-00:49:51 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (93 ms)

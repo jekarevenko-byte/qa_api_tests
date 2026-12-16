@@ -1,0 +1,2 @@
+01:59:29 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Public since defense large agent.'}
+01:59:29 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (102 ms)
