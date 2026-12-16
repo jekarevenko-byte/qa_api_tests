@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 64,
+  "headers": {
+    "Date": "Wed, 16 Dec 2026 16:48:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "438",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b6-kNS6d+6XpXBt/lfeKkNBB9Vc/JU\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599988",
+    "x-ratelimit-reset": "1797440727",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=48DfiFfOujotEPva9ijKCbzAYD0QEChm4SRa5GPE5SL%2BEGrnqylrbr5Xvmfd0SYFvxv4GisgIQxdY8O%2BsRdT9mN7SU9MhvBvGcidGCjQIkJcWXbH4t5PDWutPZH34V3Q79xrxH2YM1FNjJHGRw%2Bo\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6af2c9e2be370f3-CMH",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Richard Rasmussen",
+    "username": "melanie41",
+    "email": "ypatel@example.net",
+    "phone": "667-993-8691x959",
+    "website": "martinez.biz",
+    "address": {
+      "street": "Brian Views",
+      "suite": "Suite 992",
+      "city": "Leachbury",
+      "zipcode": "55145"
+    },
+    "company": {
+      "name": "Price-Morgan",
+      "catchPhrase": "Networked interactive instruction set",
+      "bs": "iterate wireless web services"
+    },
+    "id": 11
+  }
+}

@@ -1,2 +1,0 @@
-01:59:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Julie Hanna', 'username': 'jameshoward', 'email': 'katherinegarcia@example.net', 'phone': '4036444256', 'website': 'golden.com', 'address': {'street': 'Brian Land', 'suite': 'Apt. 675', 'city': 'West Rebecca', 'zipcode': '84047'}, 'company': {'name': 'Rodriguez Inc', 'catchPhrase': 'Optional context-sensitive benchmark', 'bs': 'target dot-com e-tailers'}}
-01:59:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (96 ms)

@@ -1,0 +1,2 @@
+16:48:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Richard Rasmussen', 'username': 'melanie41', 'email': 'ypatel@example.net', 'phone': '667-993-8691x959', 'website': 'martinez.biz', 'address': {'street': 'Brian Views', 'suite': 'Suite 992', 'city': 'Leachbury', 'zipcode': '55145'}, 'company': {'name': 'Price-Morgan', 'catchPhrase': 'Networked interactive instruction set', 'bs': 'iterate wireless web services'}}
+16:48:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (64 ms)

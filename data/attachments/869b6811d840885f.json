@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 108,
+  "headers": {
+    "Date": "Wed, 16 Dec 2026 16:48:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1bd-nUcxUoTe/JixvcnOcGKCChPajXo\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599985",
+    "x-ratelimit-reset": "1797440727",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=mmwSxe1cgJsDvTvfIZR9%2BIfBkVA6JdIbCH%2FWBq20pik%2FVAZuYQ24rom7Alstb1qvWkO2vdicL3V0J3Ge%2FHr%2BhtxIW86iXgifalpm4R7nXBsQxvos%2F09ZwVaIkWIU03KgfR%2FU5O4RCRNUkMNFewNh\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6af2c9f68dc70f3-CMH",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "toddtanner",
+    "email": "phyllis44@example.org",
+    "phone": "689-448-7936",
+    "website": "burke-bell.biz",
+    "address": {
+      "street": "Ellen Tunnel",
+      "suite": "Apt. 244",
+      "city": "New Steven",
+      "zipcode": "03848"
+    },
+    "company": {
+      "name": "Johnston Group",
+      "catchPhrase": "Assimilated dedicated superstructure",
+      "bs": "visualize next-generation deliverables"
+    },
+    "id": 1
+  }
+}

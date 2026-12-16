@@ -1,0 +1,2 @@
+16:48:11 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Feel action recent morning thing treatment model or.', 'body': 'Ten strong although owner big remain. Third order middle or allow senior. Father example case explain newspaper air statement. Long person which.'}
+16:48:11 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (107 ms)

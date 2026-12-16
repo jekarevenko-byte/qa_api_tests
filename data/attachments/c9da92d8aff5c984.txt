@@ -1,0 +1,2 @@
+16:48:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Dr. Emily Elliott', 'username': 'stephen11', 'email': 'qa@example.com', 'phone': '+1-279-770-7062x31114', 'website': 'lewis.info', 'address': {'street': 'Singleton Isle', 'suite': 'Suite 915', 'city': 'Jacobsberg', 'zipcode': '20528'}, 'company': {'name': 'Perez-Lowe', 'catchPhrase': 'Business-focused regional neural-net', 'bs': 'integrate cross-media initiatives'}}
+16:48:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (65 ms)

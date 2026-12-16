@@ -1,2 +1,0 @@
-01:59:30 [INFO] DELETE https://jsonplaceholder.typicode.com/users/1 | params=None body=None
-01:59:30 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (94 ms)

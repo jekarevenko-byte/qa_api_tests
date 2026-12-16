@@ -1,2 +1,0 @@
-01:59:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Amanda Cox', 'username': 'michael08', 'email': 'kimberlytaylor@example.org', 'phone': '(852)971-8454', 'website': 'gordon-white.com', 'address': {'street': 'Wilson Row', 'suite': 'Apt. 665', 'city': 'Wilsonstad', 'zipcode': '89300'}, 'company': {'name': 'Green-Stevens', 'catchPhrase': 'Operative regional flexibility', 'bs': 'engineer strategic solutions'}}
-01:59:29 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (95 ms)

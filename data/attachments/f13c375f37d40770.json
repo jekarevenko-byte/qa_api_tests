@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 65,
+  "headers": {
+    "Date": "Wed, 16 Dec 2026 16:48:12 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "442",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ba-JSqV2EGPRtlLqpdCuHCb6antnpI\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1797440727",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3vVdGUV1LFAWWSq%2BqYKabPYlWpu5kXW0cTQoBm7MTO5v9VO4a78H8zpZw9nJSx%2BftPNjMQyF0O8pCWbxVZz1xRtPa1a8BHNg7dEOwHedgcAlv7aCvP1E67AZMH8Y92eQE5zEdwAJay1HcXxu9%2BFU\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6af2c9f0f3070f3-CMH",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Dr. Emily Elliott",
+    "username": "stephen11",
+    "email": "qa@example.com",
+    "phone": "+1-279-770-7062x31114",
+    "website": "lewis.info",
+    "address": {
+      "street": "Singleton Isle",
+      "suite": "Suite 915",
+      "city": "Jacobsberg",
+      "zipcode": "20528"
+    },
+    "company": {
+      "name": "Perez-Lowe",
+      "catchPhrase": "Business-focused regional neural-net",
+      "bs": "integrate cross-media initiatives"
+    },
+    "id": 11
+  }
+}

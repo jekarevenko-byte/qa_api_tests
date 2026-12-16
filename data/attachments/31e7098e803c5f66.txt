@@ -1,2 +1,0 @@
-01:59:29 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'hryan', 'email': 'clarkjessica@example.org', 'phone': '+1-881-639-4360x1426', 'website': 'jones-baker.com', 'address': {'street': 'Haley Dam', 'suite': 'Suite 208', 'city': 'Port Cindy', 'zipcode': '56786'}, 'company': {'name': 'Smith-Gordon', 'catchPhrase': 'Cloned object-oriented functionalities', 'bs': 'drive dot-com applications'}}
-01:59:30 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (93 ms)

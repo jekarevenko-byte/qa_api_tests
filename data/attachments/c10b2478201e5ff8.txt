@@ -1,0 +1,2 @@
+16:48:12 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'juliaking', 'email': 'stephen98@example.org', 'phone': '552.475.7479x5298', 'website': 'perez.com', 'address': {'street': 'Malone Shore', 'suite': 'Suite 986', 'city': 'Mcbridemouth', 'zipcode': '04989'}, 'company': {'name': 'Wright-Jackson', 'catchPhrase': 'Polarized actuating framework', 'bs': 'drive efficient solutions'}}
+16:48:12 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (65 ms)

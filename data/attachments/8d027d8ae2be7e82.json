@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Dr. Emily Elliott",
+    "username": "stephen11",
+    "email": "qa@example.com",
+    "phone": "+1-279-770-7062x31114",
+    "website": "lewis.info",
+    "address": {
+      "street": "Singleton Isle",
+      "suite": "Suite 915",
+      "city": "Jacobsberg",
+      "zipcode": "20528"
+    },
+    "company": {
+      "name": "Perez-Lowe",
+      "catchPhrase": "Business-focused regional neural-net",
+      "bs": "integrate cross-media initiatives"
+    }
+  }
+}

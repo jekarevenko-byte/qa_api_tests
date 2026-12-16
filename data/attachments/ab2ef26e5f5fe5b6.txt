@@ -1,2 +1,0 @@
-01:59:30 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Anthony Lane', 'username': 'jesse78', 'email': 'qa@example.com', 'phone': '(871)412-2759', 'website': 'carter.com', 'address': {'street': 'Jason Landing', 'suite': 'Suite 920', 'city': 'Yatesburgh', 'zipcode': '96212'}, 'company': {'name': 'Wood Ltd', 'catchPhrase': 'Devolved scalable collaboration', 'bs': 'productize holistic markets'}}
-01:59:30 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (97 ms)

@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "toddtanner",
+    "email": "phyllis44@example.org",
+    "phone": "689-448-7936",
+    "website": "burke-bell.biz",
+    "address": {
+      "street": "Ellen Tunnel",
+      "suite": "Apt. 244",
+      "city": "New Steven",
+      "zipcode": "03848"
+    },
+    "company": {
+      "name": "Johnston Group",
+      "catchPhrase": "Assimilated dedicated superstructure",
+      "bs": "visualize next-generation deliverables"
+    }
+  }
+}

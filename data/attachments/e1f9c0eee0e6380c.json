@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 110,
+  "headers": {
+    "Date": "Wed, 16 Dec 2026 16:48:11 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"81-6IrWxuwHBUd85U7AxvgfXgCqbbc\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599994",
+    "x-ratelimit-reset": "1797440727",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=2WF%2FlvclZXduBlDS11KVyvIqC%2BUo6zRxpBw7lm%2FESo6%2BKcXcdyX%2F%2Fz47o7n%2FKDb0qir64nZSZvi1yrmwuJa%2B28yt%2FOr6EOl7BsFPuz9sqCbN3Z85Ug8KlRJvAAnHlxmIRri87%2BsgQ%2B6QiWrAiblx\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6af2c97ebe4cbf7-DTW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated",
+    "body": "Chance live special exactly attention glass. Kind point yourself.",
+    "id": 1
+  }
+}

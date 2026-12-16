@@ -1,2 +1,0 @@
-01:59:28 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Deal machine among. Model weight image machine. Structure short key food score cover economy lot.'}
-01:59:29 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (105 ms)
