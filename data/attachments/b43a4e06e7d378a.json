@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "michellesanders",
+    "email": "feliciatrevino@example.org",
+    "phone": "001-439-271-5631x7476",
+    "website": "woodward-perkins.com",
+    "address": {
+      "street": "Harrison Park",
+      "suite": "Suite 837",
+      "city": "Noblefort",
+      "zipcode": "72002"
+    },
+    "company": {
+      "name": "Jefferson, Hogan and Phelps",
+      "catchPhrase": "Advanced bi-directional moratorium",
+      "bs": "benchmark dynamic interfaces"
+    }
+  }
+}

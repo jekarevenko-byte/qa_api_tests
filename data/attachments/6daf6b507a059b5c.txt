@@ -1,2 +1,0 @@
-16:48:12 [INFO] GET https://jsonplaceholder.typicode.com/users/99999 | params=None body=None
-16:48:12 [INFO] ← 404 https://jsonplaceholder.typicode.com/users/99999  (81 ms)

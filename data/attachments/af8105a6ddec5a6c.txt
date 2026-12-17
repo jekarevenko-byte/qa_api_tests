@@ -1,2 +1,0 @@
-16:48:11 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Job left break design keep. Her population recognize challenge. Some result environmental pressure. Remain summer her feel discussion property.'}
-16:48:11 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (68 ms)

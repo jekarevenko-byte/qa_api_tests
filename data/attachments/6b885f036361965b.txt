@@ -1,2 +1,0 @@
-16:48:12 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'curtis04', 'email': 'april71@example.org', 'phone': '760-989-9440', 'website': 'hicks.info', 'address': {'street': 'Lynn Bypass', 'suite': 'Apt. 685', 'city': 'Beckyland', 'zipcode': '45286'}, 'company': {'name': 'Hayes-Rios', 'catchPhrase': 'Assimilated fault-tolerant core', 'bs': 'mesh global partnerships'}}
-16:48:12 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (67 ms)

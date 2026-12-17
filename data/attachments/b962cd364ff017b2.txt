@@ -1,0 +1,2 @@
+12:33:01 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Joshua Lopez', 'username': 'smithelizabeth', 'email': 'alyssavargas@example.com', 'phone': '(227)985-7714', 'website': 'sanders.com', 'address': {'street': 'Sanders Point', 'suite': 'Apt. 365', 'city': 'Traceyview', 'zipcode': '82448'}, 'company': {'name': 'Rivera, Lopez and Pittman', 'catchPhrase': 'Reactive asynchronous synergy', 'bs': 'embrace intuitive partnerships'}}
+12:33:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (94 ms)

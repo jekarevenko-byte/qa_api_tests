@@ -1,0 +1,2 @@
+12:33:02 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'michellesanders', 'email': 'feliciatrevino@example.org', 'phone': '001-439-271-5631x7476', 'website': 'woodward-perkins.com', 'address': {'street': 'Harrison Park', 'suite': 'Suite 837', 'city': 'Noblefort', 'zipcode': '72002'}, 'company': {'name': 'Jefferson, Hogan and Phelps', 'catchPhrase': 'Advanced bi-directional moratorium', 'bs': 'benchmark dynamic interfaces'}}
+12:33:02 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (261 ms)

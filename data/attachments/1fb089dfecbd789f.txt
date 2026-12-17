@@ -1,0 +1,2 @@
+12:33:01 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Amanda Morton', 'username': 'jeffery00', 'email': 'agardner@example.org', 'phone': '(664)681-4048x70105', 'website': 'hicks-cross.com', 'address': {'street': 'Kristin Forks', 'suite': 'Apt. 960', 'city': 'Martinfort', 'zipcode': '39540'}, 'company': {'name': 'Williams, Martinez and Newman', 'catchPhrase': 'Devolved next generation archive', 'bs': 'e-enable vertical networks'}}
+12:33:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (94 ms)

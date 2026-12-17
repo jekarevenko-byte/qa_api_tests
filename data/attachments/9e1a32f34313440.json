@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 94,
+  "headers": {
+    "Date": "Thu, 17 Dec 2026 12:33:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "448",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c0-h1F6La9p5iZvqWeYFprMseMEHl8\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599989",
+    "x-ratelimit-reset": "1797512419",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0ANYdHf2bRTTjOetLS7jTzspMY3yHDWEYw%2FXR19G2G2mg0qJ%2FmFFgIsKXlfI330k5haDc4oxtW%2BSS%2BpBMyVqT16jGaDmUr1uUjPHF0LuezmP7ftIJ8AWurz82UADq6kERZkYXDL%2BNBazTsjOayZn\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6b5f4310d86e8e9-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Joshua Lopez",
+    "username": "smithelizabeth",
+    "email": "alyssavargas@example.com",
+    "phone": "(227)985-7714",
+    "website": "sanders.com",
+    "address": {
+      "street": "Sanders Point",
+      "suite": "Apt. 365",
+      "city": "Traceyview",
+      "zipcode": "82448"
+    },
+    "company": {
+      "name": "Rivera, Lopez and Pittman",
+      "catchPhrase": "Reactive asynchronous synergy",
+      "bs": "embrace intuitive partnerships"
+    },
+    "id": 11
+  }
+}

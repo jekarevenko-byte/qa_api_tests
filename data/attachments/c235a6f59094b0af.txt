@@ -1,0 +1,2 @@
+12:33:01 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'George Cunningham', 'username': 'denisemiller', 'email': 'qa@example.com', 'phone': '+1-250-680-0533x90360', 'website': 'holloway.biz', 'address': {'street': 'Jones Walks', 'suite': 'Suite 341', 'city': 'New Edgar', 'zipcode': '62136'}, 'company': {'name': 'Wood, Wilson and Kirby', 'catchPhrase': 'Integrated 3rdgeneration application', 'bs': 'leverage virtual solutions'}}
+12:33:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (93 ms)

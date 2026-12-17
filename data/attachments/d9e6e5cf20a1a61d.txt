@@ -1,0 +1,2 @@
+12:33:00 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Also though of within actually young.', 'body': 'Different high behind wrong. Else with Democrat weight along total thought.'}
+12:33:00 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (275 ms)
