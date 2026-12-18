@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 17,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 12:08:10 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ac-YRPH0omVVwrmNkezDJc1Q0GSRKI\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599985",
+    "x-ratelimit-reset": "1797598819",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=uySEW6Fj3riio5bHa7vO9gEFtZP6FUFXWOfTygQ1PiqwflopIC6zCtfL2YNnblhNwClAHU0QcOQftBiFieWe8pPKQr%2BnR7RifY1OE9hKaJlP9Ip0AS7O4rzBk4BmdvFfMmTAOC8dHZEJg8oJez8i\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6be0d2b5aa11f62-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "crystalbowman",
+    "email": "priceanne@example.com",
+    "phone": "(791)415-0072",
+    "website": "herrera-johnson.info",
+    "address": {
+      "street": "Carlos Ridge",
+      "suite": "Apt. 839",
+      "city": "Victorside",
+      "zipcode": "72042"
+    },
+    "company": {
+      "name": "Gordon-Green",
+      "catchPhrase": "Multi-lateral impactful access",
+      "bs": "extend B2B networks"
+    },
+    "id": 1
+  }
+}

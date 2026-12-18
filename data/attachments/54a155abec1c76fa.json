@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Laurie Berry",
+    "username": "cynthia92",
+    "email": "daviswayne@example.com",
+    "phone": "857.240.6247x49492",
+    "website": "smith.com",
+    "address": {
+      "street": "Elizabeth Vista",
+      "suite": "Suite 677",
+      "city": "New Wendy",
+      "zipcode": "79911"
+    },
+    "company": {
+      "name": "Giles, Johnson and Nelson",
+      "catchPhrase": "Ameliorated hybrid info-mediaries",
+      "bs": "disintermediate viral eyeballs"
+    }
+  }
+}

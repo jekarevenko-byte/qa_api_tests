@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "mccalljames",
+    "email": "rlucas@example.org",
+    "phone": "(420)472-3970x022",
+    "website": "howe-hernandez.com",
+    "address": {
+      "street": "Moore Ferry",
+      "suite": "Suite 741",
+      "city": "Parsonsville",
+      "zipcode": "63010"
+    },
+    "company": {
+      "name": "Johnson, Harris and Kaufman",
+      "catchPhrase": "Reactive attitude-oriented analyzer",
+      "bs": "benchmark customized e-tailers"
+    }
+  }
+}

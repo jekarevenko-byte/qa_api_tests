@@ -1,2 +1,0 @@
-12:33:02 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'jamesanderson', 'email': 'andrewflores@example.com', 'phone': '9228237826', 'website': 'rodriguez.com', 'address': {'street': 'Wendy Vista', 'suite': 'Apt. 806', 'city': 'Lewisborough', 'zipcode': '97633'}, 'company': {'name': 'Carpenter and Sons', 'catchPhrase': 'Down-sized context-sensitive definition', 'bs': 'aggregate compelling relationships'}}
-12:33:02 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (100 ms)

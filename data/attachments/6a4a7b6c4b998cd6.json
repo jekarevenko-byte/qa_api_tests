@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "crystalbowman",
+    "email": "priceanne@example.com",
+    "phone": "(791)415-0072",
+    "website": "herrera-johnson.info",
+    "address": {
+      "street": "Carlos Ridge",
+      "suite": "Apt. 839",
+      "city": "Victorside",
+      "zipcode": "72042"
+    },
+    "company": {
+      "name": "Gordon-Green",
+      "catchPhrase": "Multi-lateral impactful access",
+      "bs": "extend B2B networks"
+    }
+  }
+}

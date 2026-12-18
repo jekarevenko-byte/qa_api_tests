@@ -1,0 +1,2 @@
+12:08:10 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Robert Moore', 'username': 'opearson', 'email': 'mferguson@example.org', 'phone': '9774420517', 'website': 'sanchez.org', 'address': {'street': 'Ramirez Highway', 'suite': 'Apt. 156', 'city': 'Duncantown', 'zipcode': '06640'}, 'company': {'name': 'Anderson, Taylor and Campbell', 'catchPhrase': 'Fully-configurable global budgetary management', 'bs': 're-intermediate bricks-and-clicks applications'}}
+12:08:10 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (17 ms)

@@ -1,2 +1,0 @@
-12:33:01 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'ann11', 'email': 'xwalton@example.org', 'phone': '+1-486-929-0195x5167', 'website': 'wagner.org', 'address': {'street': 'Harrison Square', 'suite': 'Suite 344', 'city': 'North Hannah', 'zipcode': '39264'}, 'company': {'name': 'Watts, Fuller and Valdez', 'catchPhrase': 'Integrated systematic superstructure', 'bs': 'transform granular initiatives'}}
-12:33:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (100 ms)

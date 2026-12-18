@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 16,
+  "headers": {
+    "Date": "Fri, 18 Dec 2026 12:08:10 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "459",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1cb-WtpZICxnZDbuIHROeI5KqOH7ZwM\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1797598819",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BOAuCSEXhjzr4Yvr7fsgxxRdStzxhcozFw9bTIawljebGmKy3kdzx3EjGu%2BeO7cn%2BkmgBzAkVHIQZYv5XNOmnKDW8u9Kf%2Fsk3XmumFIZaca5E6KmKFU9l2ukqhvMxRujQq1cJbqP8ahhKYV3UVtE\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6be0d2b19bc1f62-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "mccalljames",
+    "email": "rlucas@example.org",
+    "phone": "(420)472-3970x022",
+    "website": "howe-hernandez.com",
+    "address": {
+      "street": "Moore Ferry",
+      "suite": "Suite 741",
+      "city": "Parsonsville",
+      "zipcode": "63010"
+    },
+    "company": {
+      "name": "Johnson, Harris and Kaufman",
+      "catchPhrase": "Reactive attitude-oriented analyzer",
+      "bs": "benchmark customized e-tailers"
+    },
+    "id": 11
+  }
+}

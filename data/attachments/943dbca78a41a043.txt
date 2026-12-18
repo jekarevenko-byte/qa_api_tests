@@ -1,0 +1,2 @@
+12:08:10 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Laurie Berry', 'username': 'cynthia92', 'email': 'daviswayne@example.com', 'phone': '857.240.6247x49492', 'website': 'smith.com', 'address': {'street': 'Elizabeth Vista', 'suite': 'Suite 677', 'city': 'New Wendy', 'zipcode': '79911'}, 'company': {'name': 'Giles, Johnson and Nelson', 'catchPhrase': 'Ameliorated hybrid info-mediaries', 'bs': 'disintermediate viral eyeballs'}}
+12:08:10 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (18 ms)

@@ -1,2 +1,0 @@
-12:33:01 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Huge bank room weight. Set sister power next. Give first bank catch star sea medical.'}
-12:33:01 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (98 ms)

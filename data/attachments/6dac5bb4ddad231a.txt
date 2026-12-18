@@ -1,2 +1,0 @@
-12:33:00 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Few country cup poor. Accept fly popular official. Budget way not kid treat some teach culture.'}
-12:33:01 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (260 ms)

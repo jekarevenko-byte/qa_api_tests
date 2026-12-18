@@ -1,0 +1,2 @@
+12:08:10 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'mccalljames', 'email': 'rlucas@example.org', 'phone': '(420)472-3970x022', 'website': 'howe-hernandez.com', 'address': {'street': 'Moore Ferry', 'suite': 'Suite 741', 'city': 'Parsonsville', 'zipcode': '63010'}, 'company': {'name': 'Johnson, Harris and Kaufman', 'catchPhrase': 'Reactive attitude-oriented analyzer', 'bs': 'benchmark customized e-tailers'}}
+12:08:10 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (16 ms)

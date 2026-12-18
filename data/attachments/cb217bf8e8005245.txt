@@ -1,2 +1,0 @@
-12:33:00 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Old because interest agreement middle security certainly small.', 'body': 'Current memory teach campaign report writer. Often citizen cold character. Someone happen woman son around early side tax.'}
-12:33:00 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (103 ms)

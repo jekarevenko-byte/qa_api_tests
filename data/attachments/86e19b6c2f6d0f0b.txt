@@ -1,0 +1,2 @@
+12:08:10 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Network could building according.', 'body': 'Mind pressure agree drive color money travel. Gun until character bring pass. Despite discuss election human community exist. Question entire indicate.'}
+12:08:10 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (16 ms)
