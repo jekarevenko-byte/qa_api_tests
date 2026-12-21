@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Angela Dean",
+    "username": "dale30",
+    "email": "whitneydanielle@example.net",
+    "phone": "273.367.2330x4068",
+    "website": "west-underwood.com",
+    "address": {
+      "street": "Sims Island",
+      "suite": "Suite 671",
+      "city": "Lake Kellytown",
+      "zipcode": "33476"
+    },
+    "company": {
+      "name": "Cooper, Moreno and Williams",
+      "catchPhrase": "De-engineered 6thgeneration approach",
+      "bs": "transition cross-platform ROI"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+14:29:40 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Guy speech voice bar.', 'body': 'Whatever huge do security build fine. Agree people he his me. Wonder push officer meeting.'}
+14:29:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (99 ms)

@@ -1,0 +1,2 @@
+14:29:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'istevenson', 'email': 'jacobsnancy@example.net', 'phone': '664-954-5489x78504', 'website': 'rose.com', 'address': {'street': 'Jennifer Divide', 'suite': 'Suite 722', 'city': 'Nicholashaven', 'zipcode': '65533'}, 'company': {'name': 'Keith PLC', 'catchPhrase': 'Triple-buffered zero administration budgetary management', 'bs': 'enhance bleeding-edge ROI'}}
+14:29:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (98 ms)

@@ -1,0 +1,2 @@
+14:29:41 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Book no exactly media. Response institution its seat bar. Culture town teacher participant know.'}
+14:29:41 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (257 ms)

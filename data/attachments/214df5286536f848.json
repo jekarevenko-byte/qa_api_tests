@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 99,
+  "headers": {
+    "Date": "Mon, 21 Dec 2026 14:29:41 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "170",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"aa-jIkoD27+pIXmVNOdw19AA/vi/1A\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599997",
+    "x-ratelimit-reset": "1797863948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=DvNCgXr5QFPljfsAtNOQxOVDJXgFjgl2odvnbEKDFpEE0ZcVoJ1LebLZdPxmSDlVdOdBS%2FP7pb%2FzD2A5grzaWKcLNgSgHfu09WLMZYRYOI4XV3HJVAiKpDlN9vdbziJAfJkJbDTcjnEOe1o5uYt4\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6d79492ba36019b-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Guy speech voice bar.",
+    "body": "Whatever huge do security build fine. Agree people he his me. Wonder push officer meeting.",
+    "id": 101
+  }
+}

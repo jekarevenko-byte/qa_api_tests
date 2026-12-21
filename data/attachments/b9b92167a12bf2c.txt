@@ -1,0 +1,2 @@
+14:29:43 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Kristy Murphy', 'username': 'hparker', 'email': 'qa@example.com', 'phone': '570-630-5621x593', 'website': 'davis.net', 'address': {'street': 'Wright Station', 'suite': 'Suite 488', 'city': 'Johnfurt', 'zipcode': '94792'}, 'company': {'name': 'Jackson LLC', 'catchPhrase': 'Fully-configurable logistical ability', 'bs': 'scale one-to-one channels'}}
+14:29:43 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (292 ms)

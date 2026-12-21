@@ -1,2 +1,0 @@
-12:08:10 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Kari Serrano', 'username': 'kaylamorales', 'email': 'qa@example.com', 'phone': '(654)475-7963x410', 'website': 'johnson.info', 'address': {'street': 'Evelyn Underpass', 'suite': 'Apt. 925', 'city': 'Lisamouth', 'zipcode': '22708'}, 'company': {'name': 'Moreno and Sons', 'catchPhrase': 'Open-architected stable attitude', 'bs': 'transition dynamic initiatives'}}
-12:08:10 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (15 ms)

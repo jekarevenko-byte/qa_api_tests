@@ -1,0 +1,2 @@
+14:29:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Matthew Garrett', 'username': 'matthewcastro', 'email': 'sylvia13@example.com', 'phone': '+1-215-306-1130', 'website': 'acosta-lopez.org', 'address': {'street': 'Lisa Neck', 'suite': 'Apt. 703', 'city': 'Brianside', 'zipcode': '56634'}, 'company': {'name': 'Howell Ltd', 'catchPhrase': 'Virtual object-oriented emulation', 'bs': 'brand vertical interfaces'}}
+14:29:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (98 ms)

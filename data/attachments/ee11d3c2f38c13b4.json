@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 109,
+  "headers": {
+    "Date": "Mon, 21 Dec 2026 14:29:42 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "464",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1d0-gjn4XpMdICFMjVidRhswiso1sts\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599988",
+    "x-ratelimit-reset": "1797863948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=jz6x%2FXMEAP%2ByJHYxkBPLbC%2BRHN%2Fzn4BjfRRKb5cwXoI0AxJiFFWeXjWwWpYwA8VL%2FPcncqZ6S3csr5ub80NyVsAUVK4l6dmfJHT6C2M51aS%2Bl3j7f%2FZ8AAqNCbtecmEiAfi298H0Hh2UiP6zPqvu\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6d7949e68023741-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Angela Dean",
+    "username": "dale30",
+    "email": "whitneydanielle@example.net",
+    "phone": "273.367.2330x4068",
+    "website": "west-underwood.com",
+    "address": {
+      "street": "Sims Island",
+      "suite": "Suite 671",
+      "city": "Lake Kellytown",
+      "zipcode": "33476"
+    },
+    "company": {
+      "name": "Cooper, Moreno and Williams",
+      "catchPhrase": "De-engineered 6thgeneration approach",
+      "bs": "transition cross-platform ROI"
+    },
+    "id": 11
+  }
+}
