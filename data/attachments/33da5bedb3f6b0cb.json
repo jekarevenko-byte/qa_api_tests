@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 24,
+  "headers": {
+    "Date": "Tue, 22 Dec 2026 13:37:53 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "434",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b2-yFAc+PpmF/Uzv+2dPhveD0tXWcU\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1797946748",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3ippaGfAqsDhnEI7cCdx3fVR0s%2B5EQQV5vwgou62FXYtQK8dsn%2FzSrHghLHpYFkQeExeebhWlhJGrznzwbwjdG%2Fj2n%2BDMXpXPmMZ5Dftcz16ubmeN4YmMMEw20VmMRjb%2FNh32frXrcRyGVpEoQsw\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6df86125fa2879e-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Matthew Ross",
+    "username": "james28",
+    "email": "qa@example.com",
+    "phone": "(441)724-6239x31498",
+    "website": "weeks-simpson.com",
+    "address": {
+      "street": "Long Glen",
+      "suite": "Suite 915",
+      "city": "Elaineton",
+      "zipcode": "24809"
+    },
+    "company": {
+      "name": "Reese and Sons",
+      "catchPhrase": "Focused neutral flexibility",
+      "bs": "re-contextualize revolutionary schemas"
+    },
+    "id": 11
+  }
+}

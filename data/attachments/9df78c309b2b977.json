@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 17,
+  "headers": {
+    "Date": "Tue, 22 Dec 2026 13:37:52 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"e6-7xJFRCB/XZGBGQfFgHDVZnyiA5s\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599993",
+    "x-ratelimit-reset": "1797946748",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=xXy%2FeXYUIhnNC2teCznYxFb6fWF%2BUEks5xDHjziHD%2FLoQXG1UmSsog6a7%2FwBaNR7XlKYPhKKjvvW0l%2F5jUVpN0zZ3cillAqTZT2rQCoW2%2FeATaRPjI0gRi3hDC%2BxkiLGXdRncATuZ1IJQOI%2FpxrU\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6df86108bede610-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated Title",
+    "body": "Represent degree view. Turn because public could animal under fight. Across major capital fine present recognize nearly. Heart buy face many range subject play.",
+    "id": 1
+  }
+}

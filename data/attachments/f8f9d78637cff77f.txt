@@ -1,2 +1,0 @@
-14:29:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Community be appear gun democratic.', 'body': 'Research sell staff trip suffer. Success approach rise who work. Husband speech report recently produce range mind partner.'}
-14:29:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (295 ms)

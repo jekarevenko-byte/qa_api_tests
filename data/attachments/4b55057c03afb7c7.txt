@@ -1,0 +1,2 @@
+13:37:53 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'nwagner', 'email': 'perryscott@example.com', 'phone': '686.855.4049x0727', 'website': 'burke-chavez.com', 'address': {'street': 'Andrew Prairie', 'suite': 'Apt. 649', 'city': 'Port Derrickbury', 'zipcode': '71629'}, 'company': {'name': 'James, Day and Stephens', 'catchPhrase': 'Synergized bandwidth-monitored database', 'bs': 'morph bleeding-edge vortals'}}
+13:37:53 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (21 ms)

@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 22,
+  "headers": {
+    "Date": "Tue, 22 Dec 2026 13:37:53 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "431",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1af-enl1I5Cb6yknHCUNb2JW/uMabls\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1797946748",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=%2BFV8wUDWuRfEStLfrwNBFwNRJVIcXrPfiiYsK48kvxBRbfN2GhGh1joeA4pKkmhLahFzt5eBDMTC4HdLXhkFdks8g1BeqdXJEPipXeGY2M%2Fh%2BTFbaTDHFKLU78C22TMHNd9XOqba9U0iqftN06K1\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6df86122f3e879e-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "schultzjoseph",
+    "email": "michaelbowen@example.org",
+    "phone": "562-431-7978",
+    "website": "ellis.net",
+    "address": {
+      "street": "Lance Hollow",
+      "suite": "Apt. 662",
+      "city": "Davidmouth",
+      "zipcode": "17705"
+    },
+    "company": {
+      "name": "Butler Inc",
+      "catchPhrase": "Profound attitude-oriented secured line",
+      "bs": "matrix scalable content"
+    },
+    "id": 11
+  }
+}

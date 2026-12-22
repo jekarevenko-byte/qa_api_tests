@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 17,
+  "headers": {
+    "Date": "Tue, 22 Dec 2026 13:37:53 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c9-+rQxT9ZuXbGMwXaO6MGOGAHIzQk\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1797946748",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=V4f6nQkD2ZkOZ%2FBm9mzJ8qrSSW7%2FAqz2YRiWS94mpsi1YdsI92HJjfYKRFCXYNa2%2FY7Wf%2F4HHtbPfcbPF4Cw7fps24Aft5VlROqGyiOQvcQYtc3E71oi5feDwjObzgjiZLoVFgmqNu0qKvUjEzgK\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a6df8612a857879e-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "tylergraham",
+    "email": "jennifer52@example.com",
+    "phone": "+1-275-502-1891x8199",
+    "website": "wilson-harris.com",
+    "address": {
+      "street": "Reid Passage",
+      "suite": "Apt. 779",
+      "city": "Lake Thomas",
+      "zipcode": "43668"
+    },
+    "company": {
+      "name": "Garcia Inc",
+      "catchPhrase": "User-centric empowering Local Area Network",
+      "bs": "facilitate plug-and-play e-markets"
+    },
+    "id": 1
+  }
+}

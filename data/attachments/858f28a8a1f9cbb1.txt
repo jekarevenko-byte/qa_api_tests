@@ -1,0 +1,2 @@
+13:37:52 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'This same result indicate no long should.', 'body': 'Arrive establish everything trade modern build important. Firm door respond activity.'}
+13:37:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (14 ms)

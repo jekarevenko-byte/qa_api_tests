@@ -1,0 +1,2 @@
+13:37:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Danielle Hays', 'username': 'davidliu', 'email': 'ereynolds@example.com', 'phone': '(319)706-7727x75771', 'website': 'walker-graves.com', 'address': {'street': 'James Street', 'suite': 'Apt. 097', 'city': 'Lake Nicole', 'zipcode': '70634'}, 'company': {'name': 'Hall-Blevins', 'catchPhrase': 'Team-oriented impactful hub', 'bs': 'deploy plug-and-play paradigms'}}
+13:37:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (14 ms)

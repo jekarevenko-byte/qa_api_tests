@@ -1,2 +1,0 @@
-14:29:43 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'ppeterson', 'email': 'john77@example.org', 'phone': '841-428-6469', 'website': 'thomas-werner.com', 'address': {'street': 'Baker Manors', 'suite': 'Suite 705', 'city': 'Lake Matthew', 'zipcode': '15127'}, 'company': {'name': 'Sexton PLC', 'catchPhrase': 'Switchable next generation paradigm', 'bs': 'maximize visionary bandwidth'}}
-14:29:43 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (255 ms)

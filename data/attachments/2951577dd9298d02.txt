@@ -1,0 +1,2 @@
+13:37:52 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Dylan Dalton Jr.', 'username': 'ucross', 'email': 'smithamy@example.org', 'phone': '+1-948-997-2512x958', 'website': 'schultz.info', 'address': {'street': 'Chase Rapid', 'suite': 'Suite 768', 'city': 'Moralesmouth', 'zipcode': '18615'}, 'company': {'name': 'Goodman Ltd', 'catchPhrase': 'Mandatory maximized Internet solution', 'bs': 'extend clicks-and-mortar solutions'}}
+13:37:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (21 ms)

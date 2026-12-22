@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 21,
+  "headers": {
+    "Date": "Tue, 22 Dec 2026 13:37:52 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "446",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1be-wt7Q7eip2RLuyZM7vXHmfZhAJac\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599989",
+    "x-ratelimit-reset": "1797946748",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=gQ30hfmlljFyL06T6yQYDD8UvjGtajJaNHdsrUtIE9jE0fV0KxBrDTf7vcenUMREcB%2Bv22XHEindBrB13z1X6JikPJMi7AVZT1cJVa%2BE%2FOzvKmeu9RVwATRF2uLyc06NEY%2FJn7yc1YCfS4tbqEnY\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6df8611eee2879e-IAD",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Dylan Dalton Jr.",
+    "username": "ucross",
+    "email": "smithamy@example.org",
+    "phone": "+1-948-997-2512x958",
+    "website": "schultz.info",
+    "address": {
+      "street": "Chase Rapid",
+      "suite": "Suite 768",
+      "city": "Moralesmouth",
+      "zipcode": "18615"
+    },
+    "company": {
+      "name": "Goodman Ltd",
+      "catchPhrase": "Mandatory maximized Internet solution",
+      "bs": "extend clicks-and-mortar solutions"
+    },
+    "id": 11
+  }
+}

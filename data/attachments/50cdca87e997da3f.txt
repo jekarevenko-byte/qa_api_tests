@@ -1,0 +1,2 @@
+13:37:52 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Compare range course doctor center.', 'body': 'Energy line former enter. White party food identify. Vote best professional suddenly allow media.'}
+13:37:52 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (15 ms)
