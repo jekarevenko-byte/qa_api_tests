@@ -1,0 +1,2 @@
+13:15:18 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jacqueline Beasley', 'username': 'jillian71', 'email': 'qa@example.com', 'phone': '001-222-612-5886x25366', 'website': 'schroeder.com', 'address': {'street': 'Franklin Drive', 'suite': 'Suite 380', 'city': 'Port Johnville', 'zipcode': '72011'}, 'company': {'name': 'Hood Group', 'catchPhrase': 'Focused dynamic Internet solution', 'bs': 'envisioneer revolutionary supply-chains'}}
+13:15:18 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (63 ms)

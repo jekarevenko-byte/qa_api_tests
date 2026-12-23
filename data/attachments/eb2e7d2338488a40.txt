@@ -1,2 +1,0 @@
-13:37:53 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Matthew Ross', 'username': 'james28', 'email': 'qa@example.com', 'phone': '(441)724-6239x31498', 'website': 'weeks-simpson.com', 'address': {'street': 'Long Glen', 'suite': 'Suite 915', 'city': 'Elaineton', 'zipcode': '24809'}, 'company': {'name': 'Reese and Sons', 'catchPhrase': 'Focused neutral flexibility', 'bs': 're-contextualize revolutionary schemas'}}
-13:37:53 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (24 ms)

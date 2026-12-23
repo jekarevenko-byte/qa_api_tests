@@ -1,0 +1,2 @@
+13:15:17 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Brother check if simple audience.', 'body': 'Support agency listen later southern experience. Catch media movie action reach door article.'}
+13:15:17 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (70 ms)

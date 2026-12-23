@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Larry Preston",
+    "username": "ghaynes",
+    "email": "kylecollins@example.org",
+    "phone": "001-452-857-5528x025",
+    "website": "garrett-moore.com",
+    "address": {
+      "street": "Griffith Prairie",
+      "suite": "Apt. 461",
+      "city": "East Nicholas",
+      "zipcode": "65229"
+    },
+    "company": {
+      "name": "Rivers-Valencia",
+      "catchPhrase": "Ameliorated clear-thinking model",
+      "bs": "engage holistic models"
+    }
+  }
+}

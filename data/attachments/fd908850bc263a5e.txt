@@ -1,0 +1,2 @@
+13:15:18 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Larry Preston', 'username': 'ghaynes', 'email': 'kylecollins@example.org', 'phone': '001-452-857-5528x025', 'website': 'garrett-moore.com', 'address': {'street': 'Griffith Prairie', 'suite': 'Apt. 461', 'city': 'East Nicholas', 'zipcode': '65229'}, 'company': {'name': 'Rivers-Valencia', 'catchPhrase': 'Ameliorated clear-thinking model', 'bs': 'engage holistic models'}}
+13:15:18 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (59 ms)

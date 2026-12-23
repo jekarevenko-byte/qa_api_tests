@@ -1,0 +1,2 @@
+13:15:18 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Mr. Todd Valenzuela', 'username': 'matthewdelgado', 'email': 'rowens@example.net', 'phone': '+1-606-384-2953x1803', 'website': 'carroll.biz', 'address': {'street': 'Lucas Isle', 'suite': 'Apt. 918', 'city': 'Lake Christopher', 'zipcode': '55340'}, 'company': {'name': 'Fitzgerald, Pugh and Macdonald', 'catchPhrase': 'Total grid-enabled installation', 'bs': 'expedite leading-edge supply-chains'}}
+13:15:18 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (58 ms)

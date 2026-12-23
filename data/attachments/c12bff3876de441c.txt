@@ -1,2 +1,0 @@
-13:37:52 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Represent degree view. Turn because public could animal under fight. Across major capital fine present recognize nearly. Heart buy face many range subject play.'}
-13:37:52 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (17 ms)
