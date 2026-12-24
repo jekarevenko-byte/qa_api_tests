@@ -1,0 +1,2 @@
+13:25:35 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Angel Potts', 'username': 'danielbenjamin', 'email': 'victor94@example.org', 'phone': '413-306-0227', 'website': 'morgan-barnett.com', 'address': {'street': 'Stephen Glens', 'suite': 'Suite 420', 'city': 'Kathyborough', 'zipcode': '86903'}, 'company': {'name': 'James Ltd', 'catchPhrase': 'Self-enabling dynamic approach', 'bs': 'whiteboard user-centric e-tailers'}}
+13:25:35 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (187 ms)

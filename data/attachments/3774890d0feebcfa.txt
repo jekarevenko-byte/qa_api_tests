@@ -1,0 +1,2 @@
+13:25:34 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Order view success cut need. Husband water animal animal.'}
+13:25:34 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (69 ms)

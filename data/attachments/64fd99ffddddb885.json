@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Regina Contreras",
+    "username": "davisebony",
+    "email": "ashleyrichardson@example.com",
+    "phone": "649-412-9572x8264",
+    "website": "silva.net",
+    "address": {
+      "street": "Duffy Bypass",
+      "suite": "Suite 730",
+      "city": "Wellsville",
+      "zipcode": "67892"
+    },
+    "company": {
+      "name": "Collins Inc",
+      "catchPhrase": "Networked methodical initiative",
+      "bs": "synthesize strategic communities"
+    }
+  }
+}

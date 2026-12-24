@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 144,
+  "headers": {
+    "Date": "Thu, 24 Dec 2026 13:25:34 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "210",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"d2-uLjRAZadGsrXi5adv271taNrnSM\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599996",
+    "x-ratelimit-reset": "1798119548",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=5KttS3ElrIzNDErS2g40FhgArIyXp7%2FUbwodgKzsYzhxyUQpdG0z4WFRm1KSznp5tNRBz8yu12jlpZfJN2rHBENJQgnWnAbwB8EIsOim8xHiA2esHbTPwE7Nb5mAaOzAYO9i2%2F3W%2Fttzx%2BOl8PDb\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6efeecaf9071ccd-MSP",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Visit myself mean some option treatment fast.",
+    "body": "Card ask indicate group close. Outside piece able strategy together. Many thousand color wall event final.",
+    "id": 101
+  }
+}

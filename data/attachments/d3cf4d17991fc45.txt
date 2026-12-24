@@ -1,2 +1,0 @@
-13:15:18 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'nicole68', 'email': 'scott58@example.net', 'phone': '001-998-594-1767', 'website': 'ramirez.com', 'address': {'street': 'Sandra Mountains', 'suite': 'Suite 285', 'city': 'East Jesus', 'zipcode': '92392'}, 'company': {'name': 'Willis-Hale', 'catchPhrase': 'Networked actuating contingency', 'bs': 'unleash end-to-end metrics'}}
-13:15:18 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (107 ms)
