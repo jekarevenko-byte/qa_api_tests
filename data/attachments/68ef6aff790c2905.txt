@@ -1,0 +1,2 @@
+13:13:26 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'katherine68', 'email': 'ronaldlevy@example.net', 'phone': '389.483.3208', 'website': 'adams.info', 'address': {'street': 'Smith Cliffs', 'suite': 'Apt. 183', 'city': 'Sparksview', 'zipcode': '96877'}, 'company': {'name': 'Calderon, Durham and Allen', 'catchPhrase': 'Cloned upward-trending moderator', 'bs': 'enhance collaborative architectures'}}
+13:13:26 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (53 ms)

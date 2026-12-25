@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 112,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 13:13:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "429",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ad-KTRyIue1YK7+GCcAnGieHKRjnkk\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1798205948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=3H9NyuwnvnVQUr4n1eQApX4w7t%2FUEl9ceHo5Hitei8Dt66Oey9%2BTRSp8eBQQjopOmcpDgTpDXerqDb%2BvSGoOFyfarduA2R4lwF%2B8gvYWuTmB3piJHCjVIVp6s1EGAHodJIb7ix15UbK7ZUZDRK4G\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6f81a640c11f032-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "michael16",
+    "email": "delacruzrachel@example.net",
+    "phone": "(709)861-7482x8581",
+    "website": "ortega.com",
+    "address": {
+      "street": "Kevin Run",
+      "suite": "Suite 508",
+      "city": "Muellerville",
+      "zipcode": "98451"
+    },
+    "company": {
+      "name": "Duke Inc",
+      "catchPhrase": "Ameliorated global installation",
+      "bs": "e-enable impactful systems"
+    },
+    "id": 11
+  }
+}

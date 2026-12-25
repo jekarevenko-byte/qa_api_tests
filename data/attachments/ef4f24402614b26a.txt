@@ -1,0 +1,2 @@
+13:13:25 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'These method option trade manage. Beat remain training successful.'}
+13:13:25 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (53 ms)

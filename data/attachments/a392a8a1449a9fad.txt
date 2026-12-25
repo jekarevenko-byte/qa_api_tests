@@ -1,0 +1,2 @@
+13:13:26 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Shelby Smith', 'username': 'wrodriguez', 'email': 'kurt17@example.net', 'phone': '001-811-505-4153x2781', 'website': 'wise.com', 'address': {'street': 'Christopher Prairie', 'suite': 'Apt. 040', 'city': 'West Richardtown', 'zipcode': '80888'}, 'company': {'name': 'Smith-Moreno', 'catchPhrase': 'Open-source asymmetric initiative', 'bs': 'iterate rich technologies'}}
+13:13:26 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (53 ms)

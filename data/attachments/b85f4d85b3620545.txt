@@ -1,0 +1,2 @@
+13:13:26 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'James Wilson', 'username': 'sarah31', 'email': 'tammy30@example.com', 'phone': '+1-421-521-4828x34911', 'website': 'edwards.net', 'address': {'street': 'Porter Highway', 'suite': 'Suite 152', 'city': 'Glendachester', 'zipcode': '21577'}, 'company': {'name': 'Anderson-Frye', 'catchPhrase': 'Stand-alone intangible throughput', 'bs': 'aggregate real-time content'}}
+13:13:26 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (53 ms)

@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "katherine68",
+    "email": "ronaldlevy@example.net",
+    "phone": "389.483.3208",
+    "website": "adams.info",
+    "address": {
+      "street": "Smith Cliffs",
+      "suite": "Apt. 183",
+      "city": "Sparksview",
+      "zipcode": "96877"
+    },
+    "company": {
+      "name": "Calderon, Durham and Allen",
+      "catchPhrase": "Cloned upward-trending moderator",
+      "bs": "enhance collaborative architectures"
+    }
+  }
+}

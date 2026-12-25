@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 53,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 13:13:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "438",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b6-Yt41lgF0cUc/h6i0PCwtUJaohVk\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599988",
+    "x-ratelimit-reset": "1798205948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=haAMRM%2FS3C8B5jKH%2FuINwI4duun8gl4dyl2HEJpXKoAi4712os77gbIUAR%2FnUhGGZk02WLU1NmuIZX4fHwAkizjceYHJPjhMwjy4Hh2PNXq9S2ne%2FxUYfCusySzp43ZeZO9Xajdbl4CHDLCz7dxw\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6f81a63abd8f032-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "James Wilson",
+    "username": "sarah31",
+    "email": "tammy30@example.com",
+    "phone": "+1-421-521-4828x34911",
+    "website": "edwards.net",
+    "address": {
+      "street": "Porter Highway",
+      "suite": "Suite 152",
+      "city": "Glendachester",
+      "zipcode": "21577"
+    },
+    "company": {
+      "name": "Anderson-Frye",
+      "catchPhrase": "Stand-alone intangible throughput",
+      "bs": "aggregate real-time content"
+    },
+    "id": 11
+  }
+}

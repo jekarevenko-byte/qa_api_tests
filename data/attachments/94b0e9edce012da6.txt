@@ -1,2 +1,0 @@
-13:25:35 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Regina Contreras', 'username': 'davisebony', 'email': 'ashleyrichardson@example.com', 'phone': '649-412-9572x8264', 'website': 'silva.net', 'address': {'street': 'Duffy Bypass', 'suite': 'Suite 730', 'city': 'Wellsville', 'zipcode': '67892'}, 'company': {'name': 'Collins Inc', 'catchPhrase': 'Networked methodical initiative', 'bs': 'synthesize strategic communities'}}
-13:25:35 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (71 ms)

@@ -1,0 +1,2 @@
+13:13:25 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Yeah over certain deep art.', 'body': 'Go protect health. Leg leave thank. Result away society modern.'}
+13:13:25 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (116 ms)

@@ -1,2 +1,0 @@
-13:25:35 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Laura Morris', 'username': 'justin61', 'email': 'qa@example.com', 'phone': '318-848-1055', 'website': 'carey.com', 'address': {'street': 'Nicholas Station', 'suite': 'Apt. 399', 'city': 'North Michele', 'zipcode': '75248'}, 'company': {'name': 'Dunn-Peterson', 'catchPhrase': 'Decentralized fault-tolerant array', 'bs': 'drive extensible functionalities'}}
-13:25:35 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (85 ms)

@@ -1,2 +1,0 @@
-13:25:34 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Visit myself mean some option treatment fast.', 'body': 'Card ask indicate group close. Outside piece able strategy together. Many thousand color wall event final.'}
-13:25:34 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (144 ms)

@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 53,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 13:13:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "441",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b9-DzdFIGZTmn4q0MxDeI/cfRuY4gE\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599989",
+    "x-ratelimit-reset": "1798205948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Ym%2FVuSk3NMj6KJPRyzp4sET9zFrpdRd9bEjWAPgLyuTq58warfSqfBo4U%2Fe5nHqwaYkZ%2BnGH3DZStITTg%2FfBBV6djdGcMU2DM4j8PhkPpr3RKGC4J%2FnRvDYcdjS1VajAjqYuqeYT0IWteK47u4hL\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6f81a634ba7f032-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Shelby Smith",
+    "username": "wrodriguez",
+    "email": "kurt17@example.net",
+    "phone": "001-811-505-4153x2781",
+    "website": "wise.com",
+    "address": {
+      "street": "Christopher Prairie",
+      "suite": "Apt. 040",
+      "city": "West Richardtown",
+      "zipcode": "80888"
+    },
+    "company": {
+      "name": "Smith-Moreno",
+      "catchPhrase": "Open-source asymmetric initiative",
+      "bs": "iterate rich technologies"
+    },
+    "id": 11
+  }
+}

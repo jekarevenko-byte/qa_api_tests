@@ -1,0 +1,2 @@
+13:13:25 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Control sister nearly both report. Than role call street film member himself decision. Yes there medical current attention player baby.'}
+13:13:25 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (115 ms)

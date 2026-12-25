@@ -1,0 +1,2 @@
+13:13:25 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Stay know hard mention.', 'body': 'Development professor knowledge. Yet can however help between.'}
+13:13:25 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (121 ms)

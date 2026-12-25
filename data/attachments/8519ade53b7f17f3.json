@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Diana Dixon",
+    "username": "lewisteresa",
+    "email": "qa@example.com",
+    "phone": "001-685-516-9422x9237",
+    "website": "bowman.com",
+    "address": {
+      "street": "Calvin Land",
+      "suite": "Suite 883",
+      "city": "North Daltonfort",
+      "zipcode": "84669"
+    },
+    "company": {
+      "name": "Shepard-Russell",
+      "catchPhrase": "Re-engineered disintermediate encryption",
+      "bs": "e-enable customized networks"
+    }
+  }
+}

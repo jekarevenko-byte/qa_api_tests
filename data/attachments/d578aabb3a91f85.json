@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 52,
+  "headers": {
+    "Date": "Fri, 25 Dec 2026 13:13:26 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "445",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1bd-tLc5y5xKtsuM/DsX3+vBgPQmgvs\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1798205948",
+    "cf-cache-status": "DYNAMIC",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=hwNaRKK7GxDC2b2PLkW0OQXftvX%2BtEbg%2BdKzOVOndHtq8lPXioV5cg7UTk5H9fSbk1hqi5Mj4fmwn6q2sq9itcNJBRuQEt4GWtnuyra%2BYW5BTgVp9yEHfjy1UVtTSy76UVXWIWyrwlxpU0XlJeYI\"}]}",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Server": "cloudflare",
+    "CF-RAY": "a6f81a64bcb6f032-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Diana Dixon",
+    "username": "lewisteresa",
+    "email": "qa@example.com",
+    "phone": "001-685-516-9422x9237",
+    "website": "bowman.com",
+    "address": {
+      "street": "Calvin Land",
+      "suite": "Suite 883",
+      "city": "North Daltonfort",
+      "zipcode": "84669"
+    },
+    "company": {
+      "name": "Shepard-Russell",
+      "catchPhrase": "Re-engineered disintermediate encryption",
+      "bs": "e-enable customized networks"
+    },
+    "id": 11
+  }
+}

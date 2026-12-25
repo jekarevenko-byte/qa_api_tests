@@ -1,0 +1,2 @@
+13:13:26 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Diana Dixon', 'username': 'lewisteresa', 'email': 'qa@example.com', 'phone': '001-685-516-9422x9237', 'website': 'bowman.com', 'address': {'street': 'Calvin Land', 'suite': 'Suite 883', 'city': 'North Daltonfort', 'zipcode': '84669'}, 'company': {'name': 'Shepard-Russell', 'catchPhrase': 'Re-engineered disintermediate encryption', 'bs': 'e-enable customized networks'}}
+13:13:26 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (52 ms)

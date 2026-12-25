@@ -1,2 +1,0 @@
-13:25:35 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'wevans', 'email': 'amyelliott@example.net', 'phone': '445.691.8217x8794', 'website': 'dunlap-marshall.com', 'address': {'street': 'Williams Valleys', 'suite': 'Apt. 692', 'city': 'Kellyland', 'zipcode': '60279'}, 'company': {'name': 'Sullivan-Hawkins', 'catchPhrase': 'Business-focused holistic structure', 'bs': 'morph compelling channels'}}
-13:25:36 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (150 ms)
