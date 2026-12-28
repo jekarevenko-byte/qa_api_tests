@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 305,
+  "headers": {
+    "Date": "Mon, 28 Dec 2026 15:47:01 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "170",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"aa-0uqhYxa3f8wteYL5/XIeZClUzDM\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599997",
+    "x-ratelimit-reset": "1798473841",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=swj8%2BE10gGRPqSe2F88X%2FssMURuGJwmp1fY%2FjJYMRRKoxucyx1v%2B55f6JOM5ff%2FUYoLaT%2B1zE7rPDeppg0HfIlZ2IX3KsJ45UTYzULhEWLyUpO97r9b9XWRsS%2F%2Fpd4rSeVG2gPQ%2FqC7x493iIgwO\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a711b37d29953e6d-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Practice safe behind think least town.",
+    "body": "Second ability product. Forward despite be station house condition build.",
+    "id": 101
+  }
+}

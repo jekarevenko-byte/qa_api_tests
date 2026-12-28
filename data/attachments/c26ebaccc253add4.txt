@@ -1,0 +1,2 @@
+15:47:02 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Miranda Sanchez', 'username': 'randyperkins', 'email': 'qcosta@example.org', 'phone': '(516)853-0222', 'website': 'kelly-lopez.net', 'address': {'street': 'Scott Radial', 'suite': 'Apt. 540', 'city': 'Bowersfort', 'zipcode': '18773'}, 'company': {'name': 'Reed Group', 'catchPhrase': 'Switchable system-worthy archive', 'bs': 'empower visionary bandwidth'}}
+15:47:03 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (97 ms)

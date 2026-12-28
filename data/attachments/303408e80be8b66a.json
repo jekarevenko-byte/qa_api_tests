@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 96,
+  "headers": {
+    "Date": "Mon, 28 Dec 2026 15:47:03 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "437",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1b5-aWtXWmZ4o2ufBiaqXYzX1IvSyGQ\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1798473841",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aWYT%2Ftc8UbPbqCc23KBqELn288IA%2BArawtlo%2Fo7veCffitvyCJyLv7mRdeuYU6h2bx7oEnnzfGgeZePqJYA%2Bz5JO3KB83iPtNAjWjrjvcyxoNmfokqTQIMHDVbAMF%2F5W284PHtcEkQ3d77GSy5rc\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a711b389480a3d1b-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Frances Green",
+    "username": "richard49",
+    "email": "qa@example.com",
+    "phone": "(474)265-6527",
+    "website": "lopez.biz",
+    "address": {
+      "street": "Gary Club",
+      "suite": "Apt. 389",
+      "city": "Lake Donnaville",
+      "zipcode": "97494"
+    },
+    "company": {
+      "name": "Morton, Oliver and Rhodes",
+      "catchPhrase": "Networked even-keeled moderator",
+      "bs": "enable world-class supply-chains"
+    },
+    "id": 11
+  }
+}

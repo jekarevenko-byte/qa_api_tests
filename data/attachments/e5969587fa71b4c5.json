@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 272,
+  "headers": {
+    "Date": "Mon, 28 Dec 2026 15:47:03 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c3-V5mTBf9crOEY27cNrIf1bHtqeD8\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1798473841",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=t%2BVRsHCYY%2FZXtIsWwg30MfABO2RKXkQ1sdHbPI0plHa1oL06RPbIY5OE55qBBCTrM61EBNo%2FsrVi%2BmVruHtkw2EGsBXA7KN6aXSznWAPpmcGN2izwfJRF1CtNcQoOlqtuuwFOL9itaTKpoRVzGVy\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a711b38bad6a3d1b-PDX",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "parrishjoseph",
+    "email": "cindy04@example.org",
+    "phone": "001-237-695-3120x0019",
+    "website": "kennedy.org",
+    "address": {
+      "street": "Ashley Streets",
+      "suite": "Suite 915",
+      "city": "Port Chloechester",
+      "zipcode": "70669"
+    },
+    "company": {
+      "name": "Fleming Group",
+      "catchPhrase": "Universal multi-tasking knowledge user",
+      "bs": "enable granular interfaces"
+    },
+    "id": 1
+  }
+}

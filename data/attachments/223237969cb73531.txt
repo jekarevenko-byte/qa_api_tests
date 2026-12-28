@@ -1,0 +1,2 @@
+15:47:03 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'James Cooper', 'username': 'jensenjames', 'email': 'mark25@example.net', 'phone': '(634)299-4926', 'website': 'liu.net', 'address': {'street': 'Steven Causeway', 'suite': 'Suite 498', 'city': 'Micheleville', 'zipcode': '80903'}, 'company': {'name': 'Kim, Wang and Davis', 'catchPhrase': 'Re-engineered national software', 'bs': 'unleash strategic e-tailers'}}
+15:47:03 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (100 ms)

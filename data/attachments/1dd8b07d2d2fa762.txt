@@ -1,0 +1,2 @@
+15:47:01 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Upon old want story often.', 'body': 'Bill town successful particularly. Then present market authority million.'}
+15:47:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (107 ms)
