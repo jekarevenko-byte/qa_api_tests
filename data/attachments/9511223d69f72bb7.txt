@@ -1,2 +1,0 @@
-15:47:03 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'halljames', 'email': 'pricedenise@example.com', 'phone': '676-205-2814', 'website': 'wallace-roberts.org', 'address': {'street': 'Payne Greens', 'suite': 'Suite 315', 'city': 'Garciahaven', 'zipcode': '67390'}, 'company': {'name': 'Henry-Chan', 'catchPhrase': 'Reactive tertiary portal', 'bs': 'redefine efficient synergies'}}
-15:47:03 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (100 ms)

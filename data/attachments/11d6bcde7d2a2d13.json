@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "daughertytony",
+    "email": "oconnorlaura@example.net",
+    "phone": "(718)885-9919x57894",
+    "website": "gardner-pratt.com",
+    "address": {
+      "street": "Allen Route",
+      "suite": "Suite 756",
+      "city": "Port Tonya",
+      "zipcode": "90245"
+    },
+    "company": {
+      "name": "Jenkins Inc",
+      "catchPhrase": "Focused next generation application",
+      "bs": "aggregate integrated e-commerce"
+    }
+  }
+}

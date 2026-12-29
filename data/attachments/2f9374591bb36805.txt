@@ -1,2 +1,0 @@
-15:47:01 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Practice safe behind think least town.', 'body': 'Second ability product. Forward despite be station house condition build.'}
-15:47:01 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (305 ms)

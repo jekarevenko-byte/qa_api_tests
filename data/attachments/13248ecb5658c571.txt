@@ -1,0 +1,2 @@
+14:40:32 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Vanessa Vang', 'username': 'fgutierrez', 'email': 'xfernandez@example.net', 'phone': '345-707-1307', 'website': 'suarez-reilly.com', 'address': {'street': 'Michael Cape', 'suite': 'Suite 826', 'city': 'Tylermouth', 'zipcode': '95362'}, 'company': {'name': 'Berry, Doyle and Foster', 'catchPhrase': 'Stand-alone systemic functionalities', 'bs': 'mesh innovative experiences'}}
+14:40:33 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (91 ms)

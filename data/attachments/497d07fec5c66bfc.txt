@@ -1,2 +1,0 @@
-15:47:03 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'joelherman', 'email': 'gonzalezmark@example.net', 'phone': '348-564-3261', 'website': 'alvarado.info', 'address': {'street': 'Eugene Glens', 'suite': 'Suite 454', 'city': 'Williamfort', 'zipcode': '53705'}, 'company': {'name': 'Wilson, Rios and Morris', 'catchPhrase': 'Visionary high-level moratorium', 'bs': 'incubate leading-edge markets'}}
-15:47:03 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (276 ms)

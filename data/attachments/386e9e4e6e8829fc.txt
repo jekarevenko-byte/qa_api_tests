@@ -1,2 +1,0 @@
-15:47:03 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'parrishjoseph', 'email': 'cindy04@example.org', 'phone': '001-237-695-3120x0019', 'website': 'kennedy.org', 'address': {'street': 'Ashley Streets', 'suite': 'Suite 915', 'city': 'Port Chloechester', 'zipcode': '70669'}, 'company': {'name': 'Fleming Group', 'catchPhrase': 'Universal multi-tasking knowledge user', 'bs': 'enable granular interfaces'}}
-15:47:03 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (272 ms)

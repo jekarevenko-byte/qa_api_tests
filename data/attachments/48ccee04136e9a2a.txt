@@ -1,0 +1,2 @@
+14:40:33 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Kenneth Thompson', 'username': 'sarawu', 'email': 'qa@example.com', 'phone': '443-530-9548x2226', 'website': 'raymond-leon.com', 'address': {'street': 'Daniel Unions', 'suite': 'Apt. 294', 'city': 'Port Christopher', 'zipcode': '76107'}, 'company': {'name': 'Hale-Branch', 'catchPhrase': 'Cross-platform responsive concept', 'bs': 'matrix web-enabled networks'}}
+14:40:33 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (248 ms)

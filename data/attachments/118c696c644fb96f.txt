@@ -1,0 +1,2 @@
+14:40:31 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Work policy charge range either.', 'body': 'Throughout edge occur she size education drop. Month her area where west.'}
+14:40:31 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (211 ms)

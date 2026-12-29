@@ -1,2 +1,0 @@
-15:47:02 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Success sound our seat their several. Thing resource oil edge again. Letter we certain few according.'}
-15:47:02 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (105 ms)

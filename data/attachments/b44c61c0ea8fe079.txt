@@ -1,0 +1,2 @@
+14:40:31 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Unit might degree seek.', 'body': 'Fine administration responsibility. Hundred certain get middle.'}
+14:40:31 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (221 ms)

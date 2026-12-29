@@ -1,2 +1,0 @@
-15:47:01 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Drug field commercial decade. Floor similar instead.'}
-15:47:02 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (272 ms)

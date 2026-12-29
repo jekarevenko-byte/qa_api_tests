@@ -1,2 +1,0 @@
-15:47:03 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Frances Green', 'username': 'richard49', 'email': 'qa@example.com', 'phone': '(474)265-6527', 'website': 'lopez.biz', 'address': {'street': 'Gary Club', 'suite': 'Apt. 389', 'city': 'Lake Donnaville', 'zipcode': '97494'}, 'company': {'name': 'Morton, Oliver and Rhodes', 'catchPhrase': 'Networked even-keeled moderator', 'bs': 'enable world-class supply-chains'}}
-15:47:03 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (96 ms)
