@@ -1,2 +1,0 @@
-14:40:33 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'jennasmith', 'email': 'daniel55@example.org', 'phone': '691-204-0153', 'website': 'vargas.com', 'address': {'street': 'Ashley Forks', 'suite': 'Apt. 260', 'city': 'North Stephanie', 'zipcode': '21964'}, 'company': {'name': 'Spencer Inc', 'catchPhrase': 'Seamless intangible analyzer', 'bs': 'matrix e-business supply-chains'}}
-14:40:33 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (96 ms)

@@ -1,0 +1,2 @@
+13:47:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Structure do story believe government.', 'body': 'Real piece word matter provide record agency. Show laugh board box must win contain.'}
+13:47:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (58 ms)

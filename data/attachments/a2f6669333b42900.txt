@@ -1,0 +1,2 @@
+13:47:41 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'A learn before bag despite continue candidate guess. My state brother he fine today church. Above party surface case when focus worker parent. Attack skill suffer military left PM.'}
+13:47:41 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (56 ms)

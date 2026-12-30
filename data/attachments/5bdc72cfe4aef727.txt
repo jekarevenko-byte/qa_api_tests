@@ -1,2 +1,0 @@
-14:40:32 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Kerry Hunter', 'username': 'michaelthomas', 'email': 'johnlynch@example.org', 'phone': '502.795.7325x80421', 'website': 'phillips.net', 'address': {'street': 'Patricia Underpass', 'suite': 'Suite 638', 'city': 'West Larryton', 'zipcode': '83796'}, 'company': {'name': 'Moore-Stone', 'catchPhrase': 'Reactive methodical firmware', 'bs': 'transform compelling ROI'}}
-14:40:32 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (105 ms)

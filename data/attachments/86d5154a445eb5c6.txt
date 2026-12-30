@@ -1,0 +1,2 @@
+13:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jonathan Olson', 'username': 'stephen03', 'email': 'dshah@example.org', 'phone': '+1-785-867-8491x043', 'website': 'jones.com', 'address': {'street': 'Koch Hill', 'suite': 'Apt. 055', 'city': 'North Elizabethton', 'zipcode': '32973'}, 'company': {'name': 'Barker, Short and Graves', 'catchPhrase': 'Business-focused bi-directional success', 'bs': 'mesh frictionless communities'}}
+13:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (120 ms)

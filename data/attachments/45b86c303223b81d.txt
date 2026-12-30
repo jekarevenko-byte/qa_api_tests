@@ -1,2 +1,0 @@
-14:40:33 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'sarabond', 'email': 'littlecarol@example.org', 'phone': '330-396-8448', 'website': 'turner.com', 'address': {'street': 'Smith Brook', 'suite': 'Apt. 744', 'city': 'Lambertburgh', 'zipcode': '85104'}, 'company': {'name': 'Hudson, Powell and Sweeney', 'catchPhrase': 'Upgradable clear-thinking infrastructure', 'bs': 'revolutionize innovative supply-chains'}}
-14:40:33 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (87 ms)

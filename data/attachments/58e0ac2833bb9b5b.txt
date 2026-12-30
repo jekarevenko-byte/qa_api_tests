@@ -1,0 +1,2 @@
+13:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Robert Ruiz', 'username': 'wphelps', 'email': 'qa@example.com', 'phone': '489-572-8735', 'website': 'stanley-smith.com', 'address': {'street': 'Jones Field', 'suite': 'Suite 618', 'city': 'New Marcusbury', 'zipcode': '68206'}, 'company': {'name': 'Rivera-Stone', 'catchPhrase': 'Centralized system-worthy website', 'bs': 'optimize extensible partnerships'}}
+13:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (59 ms)

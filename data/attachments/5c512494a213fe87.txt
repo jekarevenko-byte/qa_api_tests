@@ -1,2 +1,0 @@
-14:40:33 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'daughertytony', 'email': 'oconnorlaura@example.net', 'phone': '(718)885-9919x57894', 'website': 'gardner-pratt.com', 'address': {'street': 'Allen Route', 'suite': 'Suite 756', 'city': 'Port Tonya', 'zipcode': '90245'}, 'company': {'name': 'Jenkins Inc', 'catchPhrase': 'Focused next generation application', 'bs': 'aggregate integrated e-commerce'}}
-14:40:33 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (251 ms)

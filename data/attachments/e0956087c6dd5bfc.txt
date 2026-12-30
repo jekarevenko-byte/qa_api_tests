@@ -1,0 +1,2 @@
+13:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'schneiderkimberly', 'email': 'dudleykyle@example.org', 'phone': '262.719.2779x82004', 'website': 'small-berry.biz', 'address': {'street': 'Meyer Rapids', 'suite': 'Apt. 755', 'city': 'Seanburgh', 'zipcode': '26119'}, 'company': {'name': 'Bernard, Mcmillan and Clark', 'catchPhrase': 'Multi-channeled full-range access', 'bs': 'aggregate e-business web-readiness'}}
+13:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (58 ms)

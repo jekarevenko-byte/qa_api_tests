@@ -1,2 +1,0 @@
-14:40:31 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated', 'body': 'Explain executive knowledge daughter growth. Really customer center think hundred film return.'}
-14:40:32 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (218 ms)

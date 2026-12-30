@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "angela37",
+    "email": "candacedavis@example.org",
+    "phone": "559-857-7921",
+    "website": "harvey-haynes.com",
+    "address": {
+      "street": "Mason Springs",
+      "suite": "Suite 833",
+      "city": "Reyesshire",
+      "zipcode": "19925"
+    },
+    "company": {
+      "name": "Simmons, Delgado and Deleon",
+      "catchPhrase": "Cross-platform heuristic time-frame",
+      "bs": "incubate enterprise channels"
+    }
+  }
+}
