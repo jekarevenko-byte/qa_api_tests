@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 109,
+  "headers": {
+    "Date": "Thu, 31 Dec 2026 13:59:38 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "452",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c4-a0MLQU2FXNv42682k1KQiqnyVYc\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599989",
+    "x-ratelimit-reset": "1798728362",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=um65j93vxY2uyNvW7INSU%2FK3mwyTsVZw9cD%2FJUg1QhXb5ANK7NkIW8wRYZCKtBs7wWAWJuzLRhTZ6sc%2F9Cj2rWDNbZ%2BJMFejYiyehjWDL3V2LauVhIdqt2NxBkoKnM%2Bp%2BnCS4iDVHsQraT6NT3UV\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a729ce50f977e9e7-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Michael Cannon",
+    "username": "jenkinsmonica",
+    "email": "browningalyssa@example.net",
+    "phone": "(647)208-4442x02680",
+    "website": "anderson.com",
+    "address": {
+      "street": "Melissa Radial",
+      "suite": "Suite 986",
+      "city": "North Jeffreyton",
+      "zipcode": "49191"
+    },
+    "company": {
+      "name": "Rice and Sons",
+      "catchPhrase": "Future-proofed didactic alliance",
+      "bs": "optimize holistic content"
+    },
+    "id": 11
+  }
+}

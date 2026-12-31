@@ -1,0 +1,30 @@
+{
+  "method": "PUT",
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "bondmark",
+    "email": "nhernandez@example.com",
+    "phone": "001-620-710-0907",
+    "website": "love.info",
+    "address": {
+      "street": "Sean Courts",
+      "suite": "Apt. 942",
+      "city": "Lake Angela",
+      "zipcode": "50250"
+    },
+    "company": {
+      "name": "Shaw-Ochoa",
+      "catchPhrase": "Customizable maximized Internet solution",
+      "bs": "transform sticky mindshare"
+    }
+  }
+}

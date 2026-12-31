@@ -1,2 +1,0 @@
-13:47:42 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'angela37', 'email': 'candacedavis@example.org', 'phone': '559-857-7921', 'website': 'harvey-haynes.com', 'address': {'street': 'Mason Springs', 'suite': 'Suite 833', 'city': 'Reyesshire', 'zipcode': '19925'}, 'company': {'name': 'Simmons, Delgado and Deleon', 'catchPhrase': 'Cross-platform heuristic time-frame', 'bs': 'incubate enterprise channels'}}
-13:47:42 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (57 ms)

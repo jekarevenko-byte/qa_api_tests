@@ -1,0 +1,2 @@
+13:59:37 [INFO] PUT https://jsonplaceholder.typicode.com/posts/1 | params=None body={'userId': 1, 'title': 'Updated Title', 'body': 'Offer factor brother appear often individual it. Few seven value game idea eight. History other decide song.'}
+13:59:37 [INFO] ← 200 https://jsonplaceholder.typicode.com/posts/1  (105 ms)

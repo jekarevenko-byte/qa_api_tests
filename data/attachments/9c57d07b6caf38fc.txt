@@ -1,0 +1,2 @@
+13:59:38 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Michael Cannon', 'username': 'jenkinsmonica', 'email': 'browningalyssa@example.net', 'phone': '(647)208-4442x02680', 'website': 'anderson.com', 'address': {'street': 'Melissa Radial', 'suite': 'Suite 986', 'city': 'North Jeffreyton', 'zipcode': '49191'}, 'company': {'name': 'Rice and Sons', 'catchPhrase': 'Future-proofed didactic alliance', 'bs': 'optimize holistic content'}}
+13:59:38 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (109 ms)

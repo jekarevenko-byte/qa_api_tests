@@ -1,0 +1,2 @@
+13:59:38 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Test User QA', 'username': 'amybray', 'email': 'mcruz@example.net', 'phone': '(334)274-8451x86869', 'website': 'rodriguez.com', 'address': {'street': 'Loretta Port', 'suite': 'Suite 842', 'city': 'Saundershaven', 'zipcode': '17002'}, 'company': {'name': 'Price-Miles', 'catchPhrase': 'Team-oriented reciprocal framework', 'bs': 'synergize best-of-breed ROI'}}
+13:59:38 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (100 ms)

@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 98,
+  "headers": {
+    "Date": "Thu, 31 Dec 2026 13:59:38 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "445",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1bd-9NKQv37/cRDt2KV8jPZfbGqL0vE\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599986",
+    "x-ratelimit-reset": "1798728362",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Dsuhcrb0f%2BSEzsY7MInqftrSFXMGixNkd5%2B68mp%2BnTohS03xJWoKblOZVe4LLl7XMXoevdK5d6BmkqC0koask1bvkwIMDydDI%2FvMvnISSAuFV1Ma%2BgiDLb7nAUpD04BdUbH%2BosVJAEPLzq6VxloV\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a729ce52fd8ae9e7-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Christopher Frye",
+    "username": "finleyeduardo",
+    "email": "qa@example.com",
+    "phone": "+1-734-383-5256x0728",
+    "website": "case.com",
+    "address": {
+      "street": "James Path",
+      "suite": "Suite 329",
+      "city": "New Johnbury",
+      "zipcode": "19003"
+    },
+    "company": {
+      "name": "Peters Group",
+      "catchPhrase": "Stand-alone needs-based monitoring",
+      "bs": "facilitate mission-critical e-business"
+    },
+    "id": 11
+  }
+}

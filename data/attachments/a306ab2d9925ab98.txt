@@ -1,2 +1,0 @@
-13:47:41 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Suggest center enter home team across car.', 'body': 'Cultural from participant. Major business against part age Democrat. Cup itself us team wonder.'}
-13:47:41 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (54 ms)

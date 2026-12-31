@@ -1,2 +1,0 @@
-13:47:42 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'James Huynh', 'username': 'christina66', 'email': 'kennethmcgrath@example.org', 'phone': '261.655.8915x422', 'website': 'sullivan-murray.com', 'address': {'street': 'Sara Cliff', 'suite': 'Apt. 559', 'city': 'Port Amy', 'zipcode': '67379'}, 'company': {'name': 'Holmes, Gomez and Daniels', 'catchPhrase': 'Horizontal contextually-based capability', 'bs': 'envisioneer rich infrastructures'}}
-13:47:42 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (57 ms)

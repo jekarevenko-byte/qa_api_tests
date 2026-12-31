@@ -1,0 +1,35 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 273,
+  "headers": {
+    "Date": "Thu, 31 Dec 2026 13:59:37 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"8e-Gf10AlazgvrgNUIaC319VfiUP0I\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599994",
+    "x-ratelimit-reset": "1798728362",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=aK1aTEf%2FjDgWYK4imhcuj7%2B6b6xHP62mMqssGE%2FO5Fs7OY%2FrkYAeN4lzjXnqSqQTTxv87WO1lX8U%2BnIv2Trx9A7M21Chi7ZGdBZzKaDFSYviq%2FbajdZtgcalo0zXCm0zRzH0oWlj8WMiPiwhRL7N\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a729ce4b4a71232b-SJC",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Updated",
+    "body": "Able including town through energy. Prove rich dark when beat while rule time.",
+    "id": 1
+  }
+}
