@@ -1,0 +1,30 @@
+{
+  "method": "POST",
+  "url": "https://jsonplaceholder.typicode.com/users",
+  "params": null,
+  "headers": {
+    "User-Agent": "python-requests/2.34.2",
+    "Accept-Encoding": "gzip, deflate",
+    "Accept": "application/json",
+    "Connection": "keep-alive",
+    "Content-Type": "application/json"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "michaeljackson",
+    "email": "jermaine17@example.org",
+    "phone": "001-476-338-6845x221",
+    "website": "phillips-rogers.com",
+    "address": {
+      "street": "Rebecca Pine",
+      "suite": "Suite 676",
+      "city": "Leonmouth",
+      "zipcode": "12366"
+    },
+    "company": {
+      "name": "Hall-Jones",
+      "catchPhrase": "Progressive leadingedge software",
+      "bs": "mesh collaborative communities"
+    }
+  }
+}

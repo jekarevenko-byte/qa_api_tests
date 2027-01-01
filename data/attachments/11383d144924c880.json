@@ -1,0 +1,36 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 60,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 14:38:46 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "155",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"9b-+tjrwQ6MF3iEKobWpDiRBCwxH3k\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/posts/101",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599997",
+    "x-ratelimit-reset": "1798814762",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FP6hE1uo6R9C26W%2F274fTFuihfNd4D%2FrNzmGmNEZ9V04gsayuNxINfKVVr8bH7WJq%2B97yLvKwXeTzja4YwPZ1Twf26JXBxmpxa2zMtcfP%2BvehacLpp6NKZBYmAASf6xpzh11OTqE7rK3qRABEr7T\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a73245033d9f950d-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "userId": 1,
+    "title": "Unit minute win suggest too job.",
+    "body": "Purpose spend good pull. Record hour rest politics left various.",
+    "id": 101
+  }
+}

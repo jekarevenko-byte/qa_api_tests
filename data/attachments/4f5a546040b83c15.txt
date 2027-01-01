@@ -1,0 +1,2 @@
+14:38:47 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'ruizdarrell', 'email': 'diana00@example.org', 'phone': '001-401-709-9619x201', 'website': 'short.info', 'address': {'street': 'Jordan Pines', 'suite': 'Suite 021', 'city': 'South Todd', 'zipcode': '60322'}, 'company': {'name': 'Scott, Simmons and Gomez', 'catchPhrase': 'Universal regional challenge', 'bs': 'expedite integrated partnerships'}}
+14:38:47 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (63 ms)

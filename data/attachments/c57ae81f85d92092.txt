@@ -1,0 +1,2 @@
+14:38:46 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Unit minute win suggest too job.', 'body': 'Purpose spend good pull. Record hour rest politics left various.'}
+14:38:46 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (60 ms)

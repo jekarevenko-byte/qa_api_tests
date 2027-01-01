@@ -1,0 +1,2 @@
+14:38:47 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Jordan Barrett', 'username': 'joshua24', 'email': 'qa@example.com', 'phone': '+1-720-416-9841x6766', 'website': 'garcia.info', 'address': {'street': 'Anderson Valleys', 'suite': 'Apt. 092', 'city': 'Port David', 'zipcode': '15252'}, 'company': {'name': 'Daniel Inc', 'catchPhrase': 'Optimized client-server workforce', 'bs': 'benchmark back-end e-business'}}
+14:38:47 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (125 ms)

@@ -1,2 +1,0 @@
-13:59:38 [INFO] PUT https://jsonplaceholder.typicode.com/users/1 | params=None body={'name': 'Updated Name', 'username': 'bondmark', 'email': 'nhernandez@example.com', 'phone': '001-620-710-0907', 'website': 'love.info', 'address': {'street': 'Sean Courts', 'suite': 'Apt. 942', 'city': 'Lake Angela', 'zipcode': '50250'}, 'company': {'name': 'Shaw-Ochoa', 'catchPhrase': 'Customizable maximized Internet solution', 'bs': 'transform sticky mindshare'}}
-13:59:39 [INFO] ← 200 https://jsonplaceholder.typicode.com/users/1  (282 ms)

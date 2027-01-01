@@ -1,2 +1,0 @@
-13:59:38 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Christopher Frye', 'username': 'finleyeduardo', 'email': 'qa@example.com', 'phone': '+1-734-383-5256x0728', 'website': 'case.com', 'address': {'street': 'James Path', 'suite': 'Suite 329', 'city': 'New Johnbury', 'zipcode': '19003'}, 'company': {'name': 'Peters Group', 'catchPhrase': 'Stand-alone needs-based monitoring', 'bs': 'facilitate mission-critical e-business'}}
-13:59:38 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (98 ms)

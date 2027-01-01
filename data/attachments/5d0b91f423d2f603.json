@@ -1,0 +1,49 @@
+{
+  "status_code": 201,
+  "reason": "Created",
+  "elapsed_ms": 62,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 14:38:47 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Content-Length": "448",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "access-control-expose-headers": "Location",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1c0-tWS5qXKIRLXJjTw9NHC+9xTa2Tg\"",
+    "expires": "-1",
+    "location": "https://jsonplaceholder.typicode.com/users/11",
+    "pragma": "no-cache",
+    "vary": "Origin, X-HTTP-Method-Override, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599987",
+    "x-ratelimit-reset": "1798814762",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=czHbGpmT%2FxkzXwEOdt8lJiDWo%2FKlPOKsw4qJzHmEdNeArFpm%2B6xLOP1WanHUo27R%2BZ0ctjLBHWImhExYztvkNSrLHHr%2FeMrRgHkAoy4Joz5SJBh1Hs4WRxJoDzZvXLUfbcz6TDN08cta1MplznbT\"}]}",
+    "Server": "cloudflare",
+    "CF-RAY": "a73245099dc62e5e-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Test User QA",
+    "username": "michaeljackson",
+    "email": "jermaine17@example.org",
+    "phone": "001-476-338-6845x221",
+    "website": "phillips-rogers.com",
+    "address": {
+      "street": "Rebecca Pine",
+      "suite": "Suite 676",
+      "city": "Leonmouth",
+      "zipcode": "12366"
+    },
+    "company": {
+      "name": "Hall-Jones",
+      "catchPhrase": "Progressive leadingedge software",
+      "bs": "mesh collaborative communities"
+    },
+    "id": 11
+  }
+}

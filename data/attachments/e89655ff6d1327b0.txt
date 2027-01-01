@@ -1,2 +1,0 @@
-13:59:38 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Mr. Jesus Wright', 'username': 'james38', 'email': 'sarahsimon@example.com', 'phone': '(602)770-4151', 'website': 'ellis.com', 'address': {'street': 'Sherry Burgs', 'suite': 'Apt. 695', 'city': 'West Stephaniefurt', 'zipcode': '99655'}, 'company': {'name': 'Bartlett and Sons', 'catchPhrase': 'Total system-worthy standardization', 'bs': 'unleash extensible initiatives'}}
-13:59:38 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (101 ms)

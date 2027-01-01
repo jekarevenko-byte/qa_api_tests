@@ -1,0 +1,2 @@
+14:38:47 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Dawn Carter', 'username': 'warnerbrett', 'email': 'jennifer75@example.org', 'phone': '+1-548-251-2862x1458', 'website': 'lawson.com', 'address': {'street': 'Shawn Plains', 'suite': 'Apt. 693', 'city': 'West Kaylatown', 'zipcode': '18859'}, 'company': {'name': 'Moss, Shaw and Walker', 'catchPhrase': 'Programmable solution-oriented Graphical User Interface', 'bs': 'morph integrated functionalities'}}
+14:38:47 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (62 ms)

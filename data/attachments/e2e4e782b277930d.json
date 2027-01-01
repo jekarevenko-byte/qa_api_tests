@@ -1,0 +1,48 @@
+{
+  "status_code": 200,
+  "reason": "OK",
+  "elapsed_ms": 62,
+  "headers": {
+    "Date": "Fri, 01 Jan 2027 14:38:47 GMT",
+    "Content-Type": "application/json; charset=utf-8",
+    "Transfer-Encoding": "chunked",
+    "Connection": "keep-alive",
+    "access-control-allow-credentials": "true",
+    "Cache-Control": "no-cache",
+    "etag": "W/\"1ba-C9Rd+/eQ3iGJxUT04VTlk9IkUNI\"",
+    "expires": "-1",
+    "pragma": "no-cache",
+    "vary": "Origin, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-powered-by": "Express",
+    "x-ratelimit-limit": "3600000",
+    "x-ratelimit-remaining": "3599984",
+    "x-ratelimit-reset": "1798814762",
+    "cf-cache-status": "DYNAMIC",
+    "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+    "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZWJifKPajD8jsIab1OVAEUf4h8GSGV86JSpK54u%2FgS7yDnTVY%2BBo4ef%2B3mOZSDniWNnEfgSyCffujgFS3xwzdiHB4oWurK%2Bl4tNlXKq5BelGCB5I4FtrDNMHtBTojQfmsj%2Bc9C6hy9Rt1fWS1LD8\"}]}",
+    "Content-Encoding": "gzip",
+    "Server": "cloudflare",
+    "CF-RAY": "a732450b4ac92e5e-DFW",
+    "alt-svc": "h3=\":443\"; ma=86400"
+  },
+  "body": {
+    "name": "Updated Name",
+    "username": "peter44",
+    "email": "anthonydavila@example.com",
+    "phone": "6955137773",
+    "website": "franco-jimenez.com",
+    "address": {
+      "street": "Nicole Drive",
+      "suite": "Apt. 477",
+      "city": "Philipchester",
+      "zipcode": "10801"
+    },
+    "company": {
+      "name": "Scott-Padilla",
+      "catchPhrase": "Assimilated systematic collaboration",
+      "bs": "unleash best-of-breed channels"
+    },
+    "id": 1
+  }
+}

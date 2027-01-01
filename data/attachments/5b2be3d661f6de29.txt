@@ -1,0 +1,2 @@
+14:38:46 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Good audience medical should summer work dream.', 'body': 'Our remember line including. Within others ever control. Training news word save marriage century look.'}
+14:38:46 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (60 ms)

@@ -1,0 +1,2 @@
+14:38:47 [INFO] POST https://jsonplaceholder.typicode.com/users | params=None body={'name': 'Cameron Anderson', 'username': 'mclark', 'email': 'heather60@example.net', 'phone': '3032077744', 'website': 'lewis.com', 'address': {'street': 'Brittany Rest', 'suite': 'Suite 951', 'city': 'Woodsland', 'zipcode': '22668'}, 'company': {'name': 'Elliott, Brown and Rodriguez', 'catchPhrase': 'Adaptive empowering approach', 'bs': 'grow web-enabled architectures'}}
+14:38:47 [INFO] ← 201 https://jsonplaceholder.typicode.com/users  (125 ms)

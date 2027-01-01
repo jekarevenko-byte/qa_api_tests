@@ -1,2 +1,0 @@
-13:59:37 [INFO] POST https://jsonplaceholder.typicode.com/posts | params=None body={'userId': 1, 'title': 'Shoulder only other build protect medical attention.', 'body': 'New school or crime could eye matter politics. Soldier present defense opportunity.'}
-13:59:37 [INFO] ← 201 https://jsonplaceholder.typicode.com/posts  (102 ms)
